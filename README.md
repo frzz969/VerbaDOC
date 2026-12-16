@@ -57,21 +57,9 @@ Lalu salin folder hasil clone, atau folder adapter platform yang sesuai, ke loka
 
 Setelah instalasi, restart agent agar skill baru terdeteksi.
 
-## 📦 npm
+## 📦 Soal npm
 
-Repository ini sekaligus adalah paket npm bernama `verbadoc` dengan binary CLI `verbadoc`. Setelah paket dipublish ke npm registry oleh maintainer, bentuk pendek berikut juga berlaku:
-
-```bash
-npx verbadoc
-npm install -g verbadoc
-```
-
-Publish dilakukan maintainer dengan:
-
-```bash
-npm login
-npm publish
-```
+Instalasi VerbaDOC cukup lewat `npx` dari GitHub seperti di atas. Tidak perlu akun npm, tidak perlu login, dan tidak perlu publish ke npm registry. File `package.json` di repository ini hanya dipakai agar `npx` bisa menjalankan installer dari GitHub.
 
 ## 🔄 Alur Sistem
 
@@ -142,7 +130,7 @@ VerbaDOC/
 ├── AGENTS.md                         # Adapter generik / Codex / OpenCode
 ├── CLAUDE.md                         # Adapter Claude Code
 ├── GEMINI.md                         # Adapter Gemini CLI
-├── package.json                      # Manifest npm
+├── package.json                      # Manifest paket untuk npx
 └── README.md
 ```
 
@@ -178,7 +166,6 @@ Isi aturan tidak diduplikasi antar file. Semua adapter adalah pointer relatif ke
 | References 01-08 | ✅ Active |
 | Adapter Claude, Cursor, Gemini, OpenCode, Codex, Windsurf | ✅ Active |
 | Installer npx dari GitHub | ✅ Active |
-| Paket npm `verbadoc` | 🟡 Siap publish, menunggu `npm publish` oleh maintainer |
 
 ## 📚 Dokumentasi
 
