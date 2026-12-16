@@ -51,12 +51,12 @@ Satu baris per item, cukup sebutkan ID aturan yang diverifikasi. ID adalah label
 - [ ] **VD-02.5** Tanpa tanda pisah panjang dan tanpa sisa markup (`VD-02.5` mencakup markup tersisa); frasa AI, paralelisme negatif, pengantar panggung, dan penanda otoritas hanya ditandai bila berulang atau tidak membawa informasi (VD-02.2, VD-SKILL.5.7); kata mutiara tanpa bukti tidak dipakai.
 - [ ] **VD-03.1, VD-03.2** Setiap kalimat revisi lulus gerbang Trismanto; tanpa redundansi sinonim ganda atau jamak ganda.
 - [ ] **VD-03.3, VD-04.4** Kohesi dan koherensi terjaga; tidak ada paragraf yang bisa dipindah bebas.
-- [ ] **VD-04.1, VD-04.2** 5W+1H terpenuhi sesuai genre bila relevan dan dapat dirumuskan tanpa mengarang; struktur mengikuti logika genre.
+- [ ] **VD-04.1, VD-04.2, VD-04.3** 5W+1H terpenuhi sesuai genre bila relevan dan dapat dirumuskan tanpa mengarang; struktur mengikuti logika genre dan urutan bagiannya.
 - [ ] **VD-04.5** Konsistensi antar bagian terjaga; angka, istilah, singkatan, klaim, dan rujukan silang benar.
 - [ ] **VD-05.1, VD-05.2, VD-05.4** Klaim empiris eksternal bersumber, bertahun, berlabel asal; klaim maksimum bersyarat; tanpa kutipan atau data karangan. Angka hasil hitung sendiri dan data primer penulis tidak dipoles menjadi sumber eksternal.
 - [ ] **VD-05.3** Angka, persen, tahun, lembaga, istilah teknis, metode, variabel, hasil, kutipan, dan sitasi versi asli tidak berubah selama revisi.
 - [ ] **VD-06.1, VD-06.2, VD-06.3** Logika runtut dari klaim ke kesimpulan; tanpa kontradiksi atau rekomendasi yatim.
-- [ ] **VD-07.1, VD-07.2** Level edit terendah yang cukup; kalimat baik tidak tersentuh.
+- [ ] **VD-SKILL.5.3, VD-07.1, VD-07.2** Level edit terendah yang cukup; kalimat baik tidak ditulis ulang demi variasi dan tidak tersentuh.
 - [ ] **VD-07.4** Alur kerja dipatuhi: pratinjau dulu, satu putaran hanya yang disetujui, ambiguitas ditanyakan, kesalahan faktual dilaporkan dengan bukti.
 - [ ] **VD-07.5** Laporan hasil edit memuat versi asli, versi revisi, alasan perubahan, dan klasifikasi yang jujur.
 - [ ] **VD-SKILL.5.10, VD-SKILL.8, VD-05.6** Comparative Review selesai; BETTER/EQUIVALENT/WORSE tercatat; versi WORSE dikembalikan; bahasa laporan terindikasi/perlu ditinjau dengan confidence, tanpa klaim pasti.

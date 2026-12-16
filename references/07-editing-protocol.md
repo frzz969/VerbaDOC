@@ -14,7 +14,7 @@ Mengatur cara mengedit: sesedikit mungkin, pada level yang paling rendah yang cu
 
 ## Level Pengeditan Adaptif (0 sampai 3) (VD-07.2)
 
-Pilih level terendah yang cukup untuk masalah yang ditemukan. Naik level hanya bila level di bawahnya terbukti tidak menyelesaikan masalah.
+Pilih level terendah yang cukup untuk masalah yang ditemukan. Naik level hanya bila level di bawahnya terbukti tidak menyelesaikan masalah. Klasifikasi jenis tugas di VD-SKILL.2 langkah 1 menentukan modul yang dimuat; level di bagian ini hanya menentukan kedalaman intervensi.
 
 - **Level 0, Preservation**: tidak ada perubahan. Dipakai bila teks sudah baik, atau masalahnya hanya kemunculan tunggal frasa formal yang wajar. Level 0 adalah hasil akhir yang sah dan harus dilaporkan sebagai keputusan, bukan kegagalan.
 - **Level 1, Perbaikan Lokal**: ubah frasa atau klausa yang bermasalah dalam kalimat itu saja. Contoh: hapus pengisi, betulkan redundansi, perjelas rujukan kata ganti, pertajam diksi yang kabur.

@@ -33,7 +33,7 @@ Skill penulisan dan humanisasi dokumen untuk agen AI. VerbaDOC membantu menulis 
 
 ## Apa itu VerbaDOC?
 
-VerbaDOC adalah skill agen AI yang didistribusikan sebagai instruksi Markdown. [`SKILL.md`](SKILL.md) adalah satu-satunya sumber kebenaran: aturan inti, alur kerja, dan tabel pemuatan referensi. Panduan rinci ada di delapan modul dalam [`references/`](references/), yang dimuat sesuai kebutuhan tugas. Berkas pointer kecil untuk tiap platform agen hanya menunjuk kembali ke `SKILL.md` dan tidak menduplikasi isinya.
+VerbaDOC adalah skill agen AI yang didistribusikan sebagai instruksi Markdown. [`SKILL.md`](SKILL.md) adalah satu-satunya sumber kebenaran: aturan inti, alur kerja, dan matriks pemuatan referensi. Panduan rinci ada di delapan modul dalam [`references/`](references/), yang dimuat sesuai kebutuhan tugas. Berkas pointer kecil untuk tiap platform agen hanya menunjuk kembali ke `SKILL.md` dan tidak menduplikasi isinya.
 
 Humanisasi dalam skill ini berarti mengubah teks akademik yang generik dan berpola menjadi teks akademik yang lebih natural, spesifik, jelas, dan bervariasi, dalam register formal yang sama. Humanisasi tidak pernah berarti membuat dokumen formal terdengar seperti pesan percakapan.
 
@@ -68,7 +68,7 @@ Setiap revisi diverifikasi terhadap versi aslinya dan diklasifikasikan sebagai B
 6. **Tinjauan Perbandingan**: versi asli dibandingkan dengan revisi, diklasifikasikan BETTER, EQUIVALENT, atau WORSE.
 7. **Keputusan Akhir**: terima, pertahankan versi asli, atau kembalikan, dengan pelaporan yang jujur.
 
-Modul referensi dimuat berdasarkan jenis tugas sebagaimana ditetapkan dalam tabel Reference Loading Rules di `SKILL.md`. Misalnya, humanisasi satu paragraf memuat modul 01, 02, 03, 05, dan 07, sedangkan evaluasi laporan akhir yang menyeluruh memuat 02, 03, 04, 05, 06, dan 08.
+Modul referensi dimuat berdasarkan klasifikasi tugas sebagaimana ditetapkan dalam matriks Aturan Pemuatan Referensi di `SKILL.md`: modul wajib baris tugas dimuat di awal, modul lain dimuat progresif bila diagnosis memicunya. Misalnya, humanisasi satu paragraf memuat modul 01, 02, 03, dan ringkasan gate 08 di awal, sedangkan evaluasi laporan akhir yang menyeluruh memuat kedelapan modul.
 
 ## Agen AI yang Didukung dan Kompatibilitas
 
@@ -90,7 +90,7 @@ Bila ada konflik, `SKILL.md` kanonis di akar selalu menang atas adapter dan modu
 
 ```text
 VerbaDOC/
-├── SKILL.md                      Skill kanonis: aturan inti, alur kerja, tabel pemuatan
+├── SKILL.md                      Skill kanonis: aturan inti, alur kerja, matriks pemuatan
 ├── README.md                     Berkas ini
 ├── package.json                  Metadata installer (memungkinkan npx dari GitHub)
 ├── AGENTS.md                     Pointer agen generik
@@ -188,7 +188,7 @@ Tidak ada berkas konfigurasi. Kenob yang tersedia hanyalah:
 
 - Flag installer: `--platform`, `--dest`, dan `--dry-run` (lihat Instalasi).
 - Direktori skill per platform dan berkas pointer dalam Struktur Repo.
-- Tabel Reference Loading Rules di `SKILL.md`, yang menentukan modul mana yang dimuat untuk tugas apa. Ubah tabel itu, bukan adapter, untuk mengubah perilaku pemuatan.
+- Matriks Aturan Pemuatan Referensi di `SKILL.md`, yang menentukan modul mana yang dimuat untuk tugas apa. Ubah matriks itu, bukan adapter, untuk mengubah perilaku pemuatan.
 - Level penyuntingan yang diminta dalam prompt (0 sampai 3), per `references/07-editing-protocol.md`.
 
 Untuk mengubah aturannya sendiri, edit `SKILL.md` atau modul referensi yang relevan. Adapter adalah pointer dan bukan tempat mengubah aturan.
@@ -202,7 +202,7 @@ Seluruh aturan ada di `SKILL.md` dan modul referensi. Ringkasnya: frasa formal a
 - VerbaDOC memperbaiki dokumen; ia tidak menjamin skor atau hasil detektor apa pun, dan tidak pernah menyatakan vonis "100% AI" atau sejenisnya tentang sebuah teks.
 - Skill ini disetel untuk register akademik dan profesional bahasa Indonesia. Menerapkannya pada tulisan santai atau media sosial berada di luar cakupannya.
 - Penilaian manusia tetap diperlukan: makna yang ambigu ditandai untuk penulis atau penilai, bukan ditebak.
-- Referensi dimuat sesuai kebutuhan, sehingga agen yang melewatkan tabel pemuatan akan melewatkan aturan yang relevan.
+- Referensi dimuat sesuai kebutuhan, sehingga agen yang melewatkan matriks pemuatan akan melewatkan aturan yang relevan.
 
 ## Kontribusi
 

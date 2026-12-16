@@ -17,7 +17,7 @@ Pembaca yang ditujukan adalah penilai dokumen: dosen pembimbing, penguji, review
 
 Jalankan urutan ini untuk setiap pekerjaan menulis atau merevisi. Jangan melompat ke pengeditan sebelum langkah sebelumnya selesai.
 
-1. **Pemahaman Dokumen**: pahami maksud dokumen, jenisnya, pembaca penilainya, dan batasan yang diberikan pemilik naskah. Rumuskan dalam satu atau dua kalimat: dokumen ini untuk apa dan dinilai dengan kriteria apa.
+1. **Pemahaman Dokumen**: tindakan pertama adalah klasifikasi tugas, sebelum memuat modul apa pun selain `SKILL.md`: tetapkan jenis tugasnya (proofreading, penyuntingan paragraf, penyuntingan struktur, penulisan dokumen baru, audit konsistensi fakta dan sitasi, audit logika, atau audit/evaluasi dokumen penuh), lalu pilih baris matriks yang cocok di VD-SKILL.3. Klasifikasi ini menentukan modul yang dimuat; kedalaman intervensi tetap memakai level adaptif di VD-07.2, bukan sistem klasifikasi kedua. Selanjutnya pahami maksud dokumen, jenisnya, pembaca penilainya, dan batasan yang diberikan pemilik naskah. Rumuskan dalam satu atau dua kalimat: dokumen ini untuk apa dan dinilai dengan kriteria apa.
 2. **Analisis Suara Penulis**: kenali suara penulis asli: register, pilihan frasa yang khas, tingkat formalitas, dan pola yang sudah konsisten dan baik. Pola khas penulis dipertahankan; hanya pola AI generik yang menjadi sasaran.
 3. **Analisis Diagnostik**: petakan masalah per kalimat/paragraf/bagian sebelum mengubah apa pun, memakai modul yang relevan. Bedakan masalah nyata dari sekadar kemunculan tunggal frasa formal yang wajar.
 4. **Penyuntingan Adaptif**: edit pada level terendah yang cukup (Level 0 sampai 3, lihat `references/07-editing-protocol.md`). Level 0, yaitu mempertahankan teks apa adanya, adalah hasil yang sah.
@@ -27,18 +27,18 @@ Jalankan urutan ini untuk setiap pekerjaan menulis atau merevisi. Jangan melompa
 
 ## Aturan Pemuatan Referensi (VD-SKILL.3)
 
-| Tugas | Baca modul |
-|---|---|
-| Humanize satu paragraf atau kalimat | 01, 02, 03, 05, 07, 08 |
-| Periksa logika dan argumen | 02, 04, 05, 06, 08 |
-| Buat proposal | 02, 04, 05, 06, 07, 08 |
-| Tulis atau revisi makalah/skripsi | 01, 02, 03, 04, 05, 07, 08 |
-| Evaluasi laporan akhir secara menyeluruh | 01, 02, 03, 04, 05, 06, 07, 08 |
-| Periksa angka dan sitasi | 05, 08 |
-| Edit cepat kalimat bermasalah saja | 02, 03, 07, 08 |
-| Nilai naskah sebagai penilai | 01, 07, 08, lalu modul sesuai temuan |
+| Tugas | Wajib dimuat di awal | Muat progresif bila terdiagnosis | Tidak wajib di awal; muat bila gate terpicu |
+|---|---|---|---|
+| Proofreading satu paragraf (termasuk edit cepat satu kalimat bermasalah) | 02, 03, 08 (ringkasan gate VD-08.5) | 05 bila ada angka atau sitasi; 07 bila perlu level edit dinyatakan | 01, 04, 06 |
+| Paragraf terasa generik atau terindikasi AI (humanize satu paragraf/kalimat) | 01, 02, 03, 07, 08 (ringkasan gate VD-08.5) | 05 bila ada klaim atau angka | 04, 06, bila tidak ada diagnosis struktur atau logika |
+| Penyuntingan struktur bab atau bagian | 03, 04, 08 (ringkasan gate VD-08.5) | 01 bila suara penulis terganggu; 06 bila alur argumen ikut diperiksa; 07 bila level intervensi perlu dinyatakan atau dinaikkan | 05, bila tidak ada angka atau sitasi |
+| Audit konsistensi angka dan sitasi (periksa angka dan sitasi) | 05, 08 (ringkasan gate VD-08.5) | 04 bila inkonsistensi antar bagian; 06 bila klaim bertentangan | 01, 02, 03, 07 |
+| Audit logika dan argumentasi (periksa logika dan argumen) | 02, 06, 08 (ringkasan gate VD-08.5) | 04 bila struktur argumen rusak; 05 bila bukti berupa angka | 01, 03, 07 |
+| Tulis atau revisi proposal, makalah, atau skripsi (adaptasi genre) | 02, 04, 08 (ringkasan gate VD-08.5) | 01 bila humanisasi; 03 bila kalimat; 05 bila angka; 06 bila argumen; 07 bila penyuntingan | Modul progresif di baris ini, sampai terdiagnosis |
+| Evaluasi naskah dari sudut penilai (nilai naskah sebagai penilai) | 01, 07, 08 (modul penuh) | 02 bila register atau frasa formal bermasalah; 03 bila kalimat tidak efektif; 04 bila struktur atau genre bermasalah; 05 bila klaim angka atau sitasi perlu diverifikasi; 06 bila logika atau repetisi perlu diaudit | Tidak ada yang dilewati permanen; muat sesuai temuan |
+| Audit dokumen penuh (evaluasi laporan akhir secara menyeluruh) | 01, 02, 03, 04, 05, 06, 07, 08 (semua modul penuh) | Tidak ada yang tersisa | Tidak ada |
 
-Jika tugas menyentuh beberapa kategori, baca gabungan modulnya. Jangan membaca semua modul untuk pekerjaan kecil, dan jangan mengerjakan pekerjaan besar hanya dengan satu modul.
+**VD-SKILL.3.1 Pemuatan progresif**: mulai dari `SKILL.md` ini plus modul Wajib pada baris matriks yang terpilih. Muat modul progresif hanya bila diagnosis menemukan masalah yang aturan pengaturnya belum ada dalam konteks. Aturan inti yang tidak dapat ditawar di `SKILL.md` (VD-SKILL.5) berlaku penuh juga untuk modul yang belum dimuat. Bila tugas menyentuh beberapa kategori, gabungkan baris-barisnya; jangan membaca semua modul untuk pekerjaan kecil, dan jangan mengerjakan pekerjaan besar hanya dengan satu modul.
 
 ## Filosofi Penyuntingan (VD-SKILL.4)
 
