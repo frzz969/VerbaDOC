@@ -77,12 +77,12 @@ Modul referensi dimuat berdasarkan klasifikasi tugas sebagaimana ditetapkan dala
 | Platform | Titik masuk | Cara mencapai skill kanonis |
 |---|---|---|
 | OpenCode, Codex, agen generik | `AGENTS.md` | Pointer ke `SKILL.md` dan `references/` |
-| Claude Code | `CLAUDE.md`, `.claude/skills/VerbaDOC/SKILL.md` | Instruksi proyek plus stub penemuan yang menunjuk ke `SKILL.md` di akar |
-| Gemini CLI | `GEMINI.md`, `.gemini/skills/VerbaDOC/SKILL.md` | Instruksi proyek plus stub penemuan |
-| Cursor | `.cursor/rules/VerbaDOC.mdc` | Pointer rule ke `SKILL.md` di akar |
-| Windsurf | `.windsurf/rules/VerbaDOC.md` | Pointer rule ke `SKILL.md` di akar |
-| Codex (direktori skill) | `.codex/skills/VerbaDOC/SKILL.md` | Stub penemuan yang menunjuk ke `SKILL.md` di akar |
-| OpenCode (direktori skill) | `.opencode/skills/VerbaDOC/SKILL.md` | Stub penemuan yang menunjuk ke `SKILL.md` di akar |
+| Claude Code | `CLAUDE.md`, `.claude/VerbaDOC.md` | Instruksi proyek plus stub penemuan yang menunjuk ke `SKILL.md` di akar |
+| Gemini CLI | `GEMINI.md`, `.gemini/VerbaDOC.md` | Instruksi proyek plus stub penemuan |
+| Cursor | `.cursor/VerbaDOC.mdc` | Pointer rule ke `SKILL.md` di akar |
+| Windsurf | `.windsurf/VerbaDOC.md` | Pointer rule ke `SKILL.md` di akar |
+| Codex (direktori skill) | `.codex/VerbaDOC.md` | Stub penemuan yang menunjuk ke `SKILL.md` di akar |
+| OpenCode (direktori skill) | `.opencode/VerbaDOC.md` | Stub penemuan yang menunjuk ke `SKILL.md` di akar |
 
 Bila ada konflik, `SKILL.md` kanonis di akar selalu menang atas adapter dan modul referensi.
 
@@ -107,12 +107,12 @@ VerbaDOC/
 │   ├── 06-logical-analysis.md    Pengulangan semantik, audit penalaran logis
 │   ├── 07-editing-protocol.md    Level penyuntingan 0 sampai 3, alur kerja, pelaporan
 │   └── 08-evaluation-rubric.md   Rubrik penilai dan delivery gate
-├── .claude/skills/VerbaDOC/      Stub penemuan Claude Code
-├── .codex/skills/VerbaDOC/       Stub penemuan Codex
-├── .gemini/skills/VerbaDOC/      Stub penemuan Gemini CLI
-├── .opencode/skills/VerbaDOC/    Stub penemuan OpenCode
-├── .cursor/rules/                Pointer rule Cursor
-└── .windsurf/rules/              Pointer rule Windsurf
+├── .claude/                      Stub penemuan Claude Code
+├── .codex/                       Stub penemuan Codex
+├── .gemini/                      Stub penemuan Gemini CLI
+├── .opencode/                    Stub penemuan OpenCode
+├── .cursor/                      Pointer rule Cursor
+└── .windsurf/                    Pointer rule Windsurf
 ```
 
 ## Instalasi dan Penyiapan
