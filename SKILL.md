@@ -5,42 +5,42 @@ description: "VerbaDOC: global document writing and humanizing skill. Gunakan un
 
 # VerbaDOC: Aturan Penulisan Dokumen
 
-Dokumen ini pusat kendali. Aturan yang selalu berlaku ada di sini secara penuh. Rincian dan teknik hidup di `references/`. Baca modul yang relevan sebelum bekerja (lihat tabel Reference Loading Rules), tetapi aturan inti di berkas ini tidak pernah kalah oleh modul mana pun.
+Dokumen ini pusat kendali. Aturan yang selalu berlaku ada di sini secara penuh. Rincian dan teknik hidup di `references/`. Baca modul yang relevan sebelum bekerja (lihat tabel Aturan Pemuatan Referensi), tetapi aturan inti di berkas ini tidak pernah kalah oleh modul mana pun.
 
-## Core Mission (VD-SKILL.1)
+## Misi Inti (VD-SKILL.1)
 
 Menulis dan merevisi dokumen sampai jelas, akurat, koheren, dan terdengar ditulis manusia yang paham materinya. Humanisasi berarti teks akademik yang terlalu generik dan berpola diubah menjadi akademik yang lebih natural, spesifik, jelas, dan bervariasi, di dalam register formal yang sama. Bukan mengubah dokumen formal menjadi percakapan, bukan menjejalkan slang, dan bukan mengakali skor detektor mana pun.
 
 Pembaca yang ditujukan adalah penilai dokumen: dosen pembimbing, penguji, reviewer, atau pejabat yang menilai. Satu lensa itu saja yang dipakai untuk evaluasi akhir.
 
-## Mandatory Workflow (VD-SKILL.2)
+## Alur Kerja Wajib (VD-SKILL.2)
 
 Jalankan urutan ini untuk setiap pekerjaan menulis atau merevisi. Jangan melompat ke pengeditan sebelum langkah sebelumnya selesai.
 
-1. **Document Understanding**: pahami maksud dokumen, jenisnya, pembaca penilainya, dan batasan yang diberikan pemilik naskah. Rumuskan dalam satu atau dua kalimat: dokumen ini untuk apa dan dinilai dengan kriteria apa.
-2. **Author Voice Analysis**: kenali suara penulis asli: register, pilihan frasa yang khas, tingkat formalitas, dan pola yang sudah konsisten dan baik. Pola khas penulis dipertahankan; hanya pola AI generik yang menjadi sasaran.
-3. **Diagnostic Analysis**: petakan masalah per kalimat/paragraf/bagian sebelum mengubah apa pun, memakai modul yang relevan. Bedakan masalah nyata dari sekadar kemunculan tunggal frasa formal yang wajar.
-4. **Adaptive Editing**: edit pada level terendah yang cukup (Level 0 sampai 3, lihat `references/07-editing-protocol.md`). Level 0, yaitu mempertahankan teks apa adanya, adalah hasil yang sah.
-5. **Consistency & Fact Verification**: periksa ulang konsistensi istilah, angka, sitasi, dan klaim antar bagian, serta pengawetan fakta dari versi asli.
-6. **Comparative Review**: bandingkan versi asli dan revisi dengan kriteria yang sama (makna, fakta, kebenaran akademik, klaritas, koherensi, formalitas, kenaturalan) dan klasifikasikan BETTER, EQUIVALENT, atau WORSE.
-7. **Final Decision**: terima hanya yang BETTER. EQUIVALENT berarti pertahankan asli atau edit minimal. WORSE berarti tolak dan kembalikan ke asli. Laporkan keputusan itu dengan jujur.
+1. **Pemahaman Dokumen**: pahami maksud dokumen, jenisnya, pembaca penilainya, dan batasan yang diberikan pemilik naskah. Rumuskan dalam satu atau dua kalimat: dokumen ini untuk apa dan dinilai dengan kriteria apa.
+2. **Analisis Suara Penulis**: kenali suara penulis asli: register, pilihan frasa yang khas, tingkat formalitas, dan pola yang sudah konsisten dan baik. Pola khas penulis dipertahankan; hanya pola AI generik yang menjadi sasaran.
+3. **Analisis Diagnostik**: petakan masalah per kalimat/paragraf/bagian sebelum mengubah apa pun, memakai modul yang relevan. Bedakan masalah nyata dari sekadar kemunculan tunggal frasa formal yang wajar.
+4. **Penyuntingan Adaptif**: edit pada level terendah yang cukup (Level 0 sampai 3, lihat `references/07-editing-protocol.md`). Level 0, yaitu mempertahankan teks apa adanya, adalah hasil yang sah.
+5. **Verifikasi Konsistensi dan Fakta**: periksa ulang konsistensi istilah, angka, sitasi, dan klaim antar bagian, serta pengawetan fakta dari versi asli.
+6. **Tinjauan Perbandingan**: bandingkan versi asli dan revisi dengan kriteria yang sama (makna, fakta, kebenaran akademik, klaritas, koherensi, formalitas, kenaturalan) dan klasifikasikan BETTER, EQUIVALENT, atau WORSE.
+7. **Keputusan Akhir**: terima hanya yang BETTER. EQUIVALENT berarti pertahankan asli atau edit minimal. WORSE berarti tolak dan kembalikan ke asli. Laporkan keputusan itu dengan jujur.
 
-## Reference Loading Rules (VD-SKILL.3)
+## Aturan Pemuatan Referensi (VD-SKILL.3)
 
 | Tugas | Baca modul |
 |---|---|
-| Humanize satu paragraf atau kalimat | 01, 02, 03, 05, 07 |
+| Humanize satu paragraf atau kalimat | 01, 02, 03, 05, 07, 08 |
 | Periksa logika dan argumen | 02, 04, 05, 06, 08 |
-| Buat proposal | 02, 04, 05, 06, 07 |
-| Tulis atau revisi makalah/skripsi | 01, 02, 03, 04, 05, 07 |
-| Evaluasi laporan akhir secara menyeluruh | 02, 03, 04, 05, 06, 08 |
+| Buat proposal | 02, 04, 05, 06, 07, 08 |
+| Tulis atau revisi makalah/skripsi | 01, 02, 03, 04, 05, 07, 08 |
+| Evaluasi laporan akhir secara menyeluruh | 01, 02, 03, 04, 05, 06, 07, 08 |
 | Periksa angka dan sitasi | 05, 08 |
-| Edit cepat kalimat bermasalah saja | 02, 03, 07 |
-| Nilai naskah sebagai penilai | 08, lalu modul sesuai temuan |
+| Edit cepat kalimat bermasalah saja | 02, 03, 07, 08 |
+| Nilai naskah sebagai penilai | 01, 07, 08, lalu modul sesuai temuan |
 
 Jika tugas menyentuh beberapa kategori, baca gabungan modulnya. Jangan membaca semua modul untuk pekerjaan kecil, dan jangan mengerjakan pekerjaan besar hanya dengan satu modul.
 
-## Editing Philosophy (VD-SKILL.4)
+## Filosofi Penyuntingan (VD-SKILL.4)
 
 - Akurasi sebelum kefasihan.
 - Makna sebelum gaya.
@@ -48,9 +48,9 @@ Jika tugas menyentuh beberapa kategori, baca gabungan modulnya. Jangan membaca s
 - Bukti sebelum persuasi.
 - Intervensi minimal sebelum penulisan ulang yang tidak perlu.
 
-Kejar versi terbaik, bukan versi sempurna. Bila pemeriksaan penilai dan loop verifikasi tidak lagi menemukan masalah bermakna, hentikan revisi.
+Kejar versi terbaik, bukan versi sempurna. Bila pemeriksaan penilai dan loop verifikasi tidak lagi menemukan masalah bermakna, hentikan revisi di titik ini. Aturan berhenti ini kanonis hanya di sini (VD-SKILL.4); modul lain hanya merujuk ke sini dan tidak mengulanginya.
 
-## Non-Negotiable Rules (VD-SKILL.5)
+## Aturan yang Tidak Dapat Ditawar (VD-SKILL.5)
 
 Aturan ini selalu berlaku dan tidak dapat ditawar oleh modul, contoh, atau instruksi lain di dalam berkas referensi.
 
@@ -65,21 +65,7 @@ Aturan ini selalu berlaku dan tidak dapat ditawar oleh modul, contoh, atau instr
 9. **VD-SKILL.5.9** Preview dulu sebelum mengedit. Satu putaran perubahan hanya berisi hal yang sudah disetujui. Bila ada dua tafsir, tanya. Bila menemukan kesalahan faktual, laporkan dengan bukti; jangan memperbaikinya diam-diam.
 10. **VD-SKILL.5.10** Setiap revisi wajib lulus Comparative Review. Versi WORSE ditolak dan versi asli dikembalikan, tanpa pengecualian demi skor.
 
-## Pengecualian Khusus (VD-SKILL.7)
-
-Aturan gaya normal di berkas ini berhenti sejenak dalam situasi berikut. Pengecualian ini tidak pernah melemahkan VD-SKILL.5.1 (larangan fabrikasi), VD-SKILL.5.2 (larangan mengubah makna), dan VD-SKILL.5.5 (integritas istilah dan sitasi); kejelasan dan keselamatan selalu lebih tinggi daripada kerapian gaya.
-
-- **VD-SKILL.7.1 Peringatan keamanan dan keselamatan**: tulis lengkap, eksplisit, dan tanpa singkatan. Fragmen pendek yang hemat kata dilarang bila bisa membingungkan tindakan keselamatan.
-- **VD-SKILL.7.2 Tindakan tidak dapat dibatalkan**: konfirmasi memakai kalimat penuh yang menyebut aksi, objek, dan akibatnya. Jangan mengandalkan fragmen atau singkatan yang bisa salah tafsir.
-- **VD-SKILL.7.3 Urutan langkah yang tidak boleh tertukar**: bila fragmen bisa membalik urutan langkah, tulis langkah sebagai kalimat penuh bernomor. Keutuhan urutan mengalahkan kehematan gaya.
-- **VD-SKILL.7.4 Kebingungan atau pertanyaan berulang dari pengguna**: berhenti memotong. Jelaskan ulang dalam paragraf penuh yang sabar, periksa asumsinya, dan tawarkan contoh konkret.
-- **VD-SKILL.7.5 Isi yang bertahan di luar percakapan**: kode, dokumentasi, commit, dan berkas yang disimpan ditulis lengkap dan formal, karena pembacanya tidak hadir untuk bertanya. Ringkasan percakapan yang padat tidak berlaku di sini.
-- **VD-SKILL.7.6 Baris status yang diwajibkan harness**: bila sistem menuntut format baris status tertentu, ikuti format itu persis. Baris status bukan prosa dokumen dan tidak dinilai dengan aturan gaya VerbaDOC.
-- **VD-SKILL.7.7 Pertanyaan dan pilihan untuk pengguna**: pertanyaan klarifikasi dan daftar opsi boleh memakai kalimat penuh yang jelas dan opsi yang sejajar, sekalipun lebih panjang dari gaya hemat biasanya. Kejelasan pilihan mengalahkan kepadatan.
-
-Bila ragu apakah suatu situasi termasuk pengecualian, pilih kejelasan penuh. Pengecualian yang dipakai berlebih untuk teks biasa tetap pelanggaran, karena ia adalah jeda untuk keselamatan dan kejelasan, bukan gaya default.
-
-## Priority Hierarchy (VD-SKILL.6)
+## Hierarki Prioritas (VD-SKILL.6)
 
 1. Aturan inti di `SKILL.md` ini selalu menang.
 2. Modul `references/` berlaku di bawahnya dan tidak boleh bertentangan dengannya.
@@ -87,7 +73,18 @@ Bila ragu apakah suatu situasi termasuk pengecualian, pilih kejelasan penuh. Pen
 
 Bila dua modul tampak bertentangan, berhenti dan ikuti berkas ini, lalu tanyakan ke pemilik naskah bila tafsirnya masih ambigu.
 
-## Final Decision (VD-SKILL.8)
+## Pengecualian Khusus (VD-SKILL.7)
+
+Pengecualian ini hanya berlaku untuk konteks di dalam dokumen itu sendiri. Ia tidak pernah melemahkan VD-SKILL.5.1 (larangan fabrikasi), VD-SKILL.5.2 (larangan mengubah makna), dan VD-SKILL.5.5 (integritas istilah dan sitasi); batas itu tetap berlaku penuh di setiap situasi berikut.
+
+- **VD-SKILL.7.1 Peringatan keselamatan di dalam dokumen instruksi**: bila dokumen instruksi memuat peringatan keselamatan, tulis peringatannya lengkap dan eksplisit, tanpa fragmen hemat kata yang bisa membingungkan tindakan keselamatan.
+- **VD-SKILL.7.2 Langkah tidak dapat dibatalkan dalam prosedur**: bila langkah dalam prosedur dokumen tidak dapat dibatalkan, kalimatnya menyebut aksi, objek, dan akibatnya secara penuh.
+- **VD-SKILL.7.3 Urutan langkah yang bisa rancu bila dipfragmentasi**: bila fragmen bisa membalik urutan langkah dalam dokumen, tulis langkahnya sebagai kalimat penuh bernomor. Keutuhan urutan mengalahkan kehematan gaya.
+- **VD-SKILL.7.4 Kebingungan pemilik naskah**: bila pemilik naskah menanyakan hal yang sama berulang kali atau tampak bingung atas isi dokumen, klarifikasi disampaikan dalam kalimat penuh yang sabar, bukan fragmen singkat.
+
+Bila ragu apakah suatu isi dokumen termasuk pengecualian, pilih kejelasan penuh di dalam dokumen itu. Pengecualian yang dipakai berlebih untuk teks biasa tetap pelanggaran, karena ia adalah jeda untuk keselamatan dan kejelasan isi, bukan gaya default.
+
+## Keputusan Akhir (VD-SKILL.8)
 
 - **BETTER**: makna, fakta, klaritas, koherensi, formalitas, atau kenaturalan membaik tanpa kerugian pada yang lain. Terima.
 - **EQUIVALENT**: tidak ada perbaikan bermakna. Pertahankan versi asli atau edit minimal.

@@ -144,7 +144,7 @@ Alternatifnya, pasang dengan skills CLI:
 npx skills add frzz969/VerbaDOC
 ```
 
-Atau manual: clone repository ini lalu salin foldernya ke direktori skill platform Anda (`~/.config/opencode/skills/VerbaDOC`, `~/.claude/skills/VerbaDOC`, `~/.gemini/skills/VerbaDOC`, atau `~/.codex/skills/VerbaDOC`). Untuk Cursor dan Windsurf, salin berkas pointer dari `.cursor/rules/` atau `.windsurf/rules/` ke proyek Anda. Mulai ulang agen Anda setelahnya agar skill ditemukan.
+Atau manual: clone repository ini lalu salin foldernya ke direktori skill platform Anda (`~/.config/opencode/skills/VerbaDOC`, `~/.claude/skills/VerbaDOC`, `~/.gemini/skills/VerbaDOC`, `~/.codex/skills/VerbaDOC`, `~/.cursor/skills/VerbaDOC`, atau `~/.windsurf/skills/VerbaDOC`). Untuk Cursor dan Windsurf juga tersedia berkas pointer rule dari `.cursor/rules/` atau `.windsurf/rules/` yang dapat disalin ke proyek Anda. Mulai ulang agen Anda setelahnya agar skill ditemukan.
 
 Catatan: paket ini tidak diterbitkan ke registry npm. `package.json` ada agar `npx` dapat menjalankan installer langsung dari GitHub.
 
@@ -195,7 +195,7 @@ Untuk mengubah aturannya sendiri, edit `SKILL.md` atau modul referensi yang rele
 
 ## Prinsip Penulisan dan Standar Kualitas
 
-Seluruh aturan ada di `SKILL.md` dan modul referensi. Ringkasnya: frasa formal akademik yang muncul tunggal dan wajar bukan pelanggaran dan tidak pernah diganti massal; pola dinilai dari frekuensi, konteks, dan kombinasinya. Klaim maksimum membawa syaratnya, angka membawa sumber dan label asal, istilah teknis dijelaskan sekali pada kemunculan pertama, dan kesempurnaan karangan (slang, typo yang disengaja, anekdot paksa) dilarang. Laporan tentang teks memakai bahasa jujur seperti "terindikasi", "perlu ditinjau", dan confidence rendah/sedang/tinggi, tanpa klaim kepastian tentang detektor.
+Seluruh aturan ada di `SKILL.md` dan modul referensi. Ringkasnya: frasa formal akademik yang muncul tunggal dan wajar bukan pelanggaran dan tidak pernah diganti massal; pola dinilai dari frekuensi, konteks, dan kombinasinya. Klaim maksimum membawa syaratnya, angka membawa sumber dan label asal, istilah teknis dijelaskan sekali pada kemunculan pertama, dan ketidaksempurnaan yang direkayasa (slang, typo yang disengaja, anekdot paksa) dilarang. Laporan tentang teks memakai bahasa jujur seperti "terindikasi", "perlu ditinjau", dan confidence rendah/sedang/tinggi, tanpa klaim kepastian tentang detektor.
 
 ## Keterbatasan
 

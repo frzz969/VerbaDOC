@@ -11,7 +11,13 @@
     "AGENTS.md",
     "CLAUDE.md",
     "GEMINI.md",
-    "cli"
+    "cli",
+    ".claude",
+    ".cursor",
+    ".gemini",
+    ".opencode",
+    ".codex",
+    ".windsurf"
   ],
   "keywords": [
     "ai-skill",

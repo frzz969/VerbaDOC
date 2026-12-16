@@ -33,17 +33,16 @@ Kemanusiaan datang dari spesifisitas dan variasi yang jujur, bukan dari kerusaka
 ## Ritme dan Burstiness (VD-01.4)
 
 - Variasikan panjang kalimat: campur kalimat pendek yang tegas dengan kalimat panjang yang membawa syarat dan pengecualian.
-- Dilarang tiga kalimat berurutan dengan panjang yang hampir sama.
+- Waspadai rangkaian kalimat berurutan yang panjangnya hampir sama: bila beberapa kalimat berurutan monoton sejenis, variasikan salah satunya. Dinilai sebagai pola dan distribusi, bukan sebagai pelanggaran per kejadian.
 - Dilarang rantai kalimat pendek-pendek tanpa hubungan logis. Kalimat pendek boleh muncul, tetapi pikiran di dalamnya harus berkembang dan terhubung.
 - Variasi ritme dicapai dengan memecah atau menggabung kalimat bermasalah saja, bukan membongkar seluruh naskah.
 
 ## Pembuka Paragraf Anti-Slop (VD-01.5)
 
 - Dilarang membuka paragraf dengan pernyataan umum yang bisa dipindahkan ke dokumen lain tanpa berubah. Contoh terlarang: "Di era modern saat ini...", "Seiring dengan perkembangan zaman...", "Masalah ini merupakan tantangan yang kompleks..."
-- Kata "juga" sebagai pembuka klaim: maksimal satu kali dalam lima paragraf, dan tidak di dua paragraf berurutan.
-- Dilarang tiga paragraf berurutan dengan pola kalimat yang sama (subjek + juga + predikat).
-- Dilarang tiga paragraf berurutan dengan urutan isi yang sama (umum, rincian, konsekuensi).
-- Dari dua paragraf berurutan, minimal satu dibuka dengan hal konkret: tempat spesifik, waktu, angka, kutipan, atau peristiwa terverifikasi.
+- Kata "juga" sebagai pembuka klaim dinilai sebagai pola: bila pembuka semacam itu muncul berulang dan membuat distribusi pembuka paragraf monoton, variasikan. Tidak ada kuota numerik per kejadian.
+- Waspadai paragraf berurutan yang berpola sama (misalnya subjek + juga + predikat) atau berurutan isi yang sama (umum, rincian, konsekuensi). Penilaiannya pada pengulangan pola, bukan hitungan kaku per paragraf.
+- Bila pembuka beberapa paragraf berurutan semuanya generik, variasikan salah satunya dengan hal konkret yang sudah ada di naskah (tempat spesifik, waktu, angka, kutipan, atau peristiwa terverifikasi). Tidak ada mandat harus ada pembuka konkret dalam rentang paragraf tertentu, dan jangan mengarang hal konkret baru hanya untuk memenuhi pola.
 - Kalimat generik tetap boleh di tengah paragraf, asalkan bukan pembuka dan tidak beruntun.
 - Berlaku untuk semua bagian, termasuk daftar rekomendasi dan kesimpulan.
 
@@ -60,8 +59,8 @@ Kemanusiaan datang dari spesifisitas dan variasi yang jujur, bukan dari kerusaka
 Contoh berikut ilustrasi pola, bukan data nyata.
 
 - ❌ Buruk: "Sistem ini sangat membantu pengguna dalam melakukan berbagai aktivitas sehari-hari secara optimal dan efisien." Kalimat generik, bisa dipindah ke dokumen mana pun, tidak menyebut aktivitas atau bukti apa pun.
-- ✅ Baik: "Petugas loket menyelesaikan pendaftaran dalam dua langkah: pasien mengisi formulir, lalu petugas memverifikasi nomor antrean." Spesifik dan bisa diperiksa (ilustrasi pola, bukan klaim hasil).
+- ✅ Baik: "Sistem ini membantu pengguna menyelesaikan aktivitas hariannya [detail spesifik diperlukan: aktivitas atau bukti penggunaan yang dimaksud]." Proposisinya sama dengan versi buruk; spesifiknya hanya muncul sebagai penanda kebutuhan detail, bukan karangan baru.
 - ❌ Buruk: penyisipan slang dan typo yang disengaja agar terkesan manusiawi, misalnya "pasiennya kebanyakan nunggu lama banget" di dalam laporan resmi.
-- ✅ Baik: "Waktu tunggu pendaftaran terpanjang tercatat pada jam layanan pagi" dengan angka dan periode dari data asli bila tersedia, atau ditandai `[detail spesifik diperlukan]` bila data tidak tersedia.
-- ❌ Buruk: tiga paragraf berurutan dibuka dengan pola yang sama persis, misalnya setiap paragraf mulai dengan "Selain itu, ...".
-- ✅ Baik: paragraf berikutnya dibuka dengan fakta konkret, misalnya "Pada bulan pertama layanan, antrean pendaftaran dibuka pukul 07.30."
+- ✅ Baik: "Waktu tunggu pasien terbilang lama [detail spesifik diperlukan: angka dan periode dari data asli]." Proposisi "pasien menunggu lama" dipertahankan dalam register formal; ukurannya menjadi penanda detail, bukan temuan baru.
+- ❌ Buruk: paragraf berurutan dibuka dengan pola yang sama persis, misalnya setiap paragraf mulai dengan "Selain itu, ...".
+- ✅ Baik: paragraf berikutnya dibuka langsung dengan isi pertamanya, misalnya "[detail spesifik diperlukan: tempat, waktu, atau peristiwa terverifikasi yang menjadi pembuka paragraf ini]". Pola pembuka diubah tanpa mengarang fakta pembuka baru.

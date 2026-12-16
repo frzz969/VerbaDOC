@@ -44,24 +44,26 @@ Isi skor hanya bila diminta pemilik naskah; temuan wajib ditulis dengan lokasi y
 
 Satu baris per item, cukup sebutkan ID aturan yang diverifikasi. ID adalah label; teks aturannya ada di modul asal, tidak diduplikasi di sini. Bila satu item gagal, sebutkan ID-nya pada temuan agar bisa ditelusur 1-ke-1 ke aturan asalnya.
 
+- [ ] **VD-SKILL.5.1, VD-SKILL.5.2, VD-SKILL.5.5** Tanpa fabrikasi fakta atau sumber; makna dan sebab akibat versi asli tidak diubah tanpa otorisasi; integritas istilah teknis dan sitasi terjaga.
 - [ ] **VD-SKILL.5.4, VD-02.2** Register formal utuh; tanpa slang, typo disengaja, atau nada percakapan; frasa formal tunggal tidak diganti massal.
-- [ ] **VD-02.5** Tanpa tanda pisah panjang, sisa markup, frasa AI berulang, kata mutiara tanpa bukti.
+- [ ] **VD-01.1, VD-01.3** Suara penulis asli dipertahankan; tanpa ketidaksempurnaan yang direkayasa (slang, typo, anekdot paksa) demi terlihat manusiawi.
+- [ ] **VD-01.4, VD-01.5, VD-01.6** Ritme kalimat bervariasi sebagai pola, bukan kuota; pembuka paragraf tidak monoton dan tidak generik berurutan; tiap paragraf punya satu fungsi yang jelas.
+- [ ] **VD-02.5** Tanpa tanda pisah panjang dan tanpa sisa markup (`VD-02.5` mencakup markup tersisa); frasa AI, paralelisme negatif, pengantar panggung, dan penanda otoritas hanya ditandai bila berulang atau tidak membawa informasi (VD-02.2, VD-SKILL.5.7); kata mutiara tanpa bukti tidak dipakai.
 - [ ] **VD-03.1, VD-03.2** Setiap kalimat revisi lulus gerbang Trismanto; tanpa redundansi sinonim ganda atau jamak ganda.
 - [ ] **VD-03.3, VD-04.4** Kohesi dan koherensi terjaga; tidak ada paragraf yang bisa dipindah bebas.
-- [ ] **VD-04.1, VD-04.2** 5W+1H terpenuhi sesuai genre; struktur mengikuti logika genre.
+- [ ] **VD-04.1, VD-04.2** 5W+1H terpenuhi sesuai genre bila relevan dan dapat dirumuskan tanpa mengarang; struktur mengikuti logika genre.
 - [ ] **VD-04.5** Konsistensi antar bagian terjaga; angka, istilah, singkatan, klaim, dan rujukan silang benar.
-- [ ] **VD-05.1, VD-05.2, VD-05.4** Setiap angka bersumber, bertahun, berlabel asal; klaim maksimum bersyarat; tanpa kutipan atau data karangan.
+- [ ] **VD-05.1, VD-05.2, VD-05.4** Klaim empiris eksternal bersumber, bertahun, berlabel asal; klaim maksimum bersyarat; tanpa kutipan atau data karangan. Angka hasil hitung sendiri dan data primer penulis tidak dipoles menjadi sumber eksternal.
+- [ ] **VD-05.3** Angka, persen, tahun, lembaga, istilah teknis, metode, variabel, hasil, kutipan, dan sitasi versi asli tidak berubah selama revisi.
 - [ ] **VD-06.1, VD-06.2, VD-06.3** Logika runtut dari klaim ke kesimpulan; tanpa kontradiksi atau rekomendasi yatim.
 - [ ] **VD-07.1, VD-07.2** Level edit terendah yang cukup; kalimat baik tidak tersentuh.
+- [ ] **VD-07.4** Alur kerja dipatuhi: pratinjau dulu, satu putaran hanya yang disetujui, ambiguitas ditanyakan, kesalahan faktual dilaporkan dengan bukti.
+- [ ] **VD-07.5** Laporan hasil edit memuat versi asli, versi revisi, alasan perubahan, dan klasifikasi yang jujur.
 - [ ] **VD-SKILL.5.10, VD-SKILL.8, VD-05.6** Comparative Review selesai; BETTER/EQUIVALENT/WORSE tercatat; versi WORSE dikembalikan; bahasa laporan terindikasi/perlu ditinjau dengan confidence, tanpa klaim pasti.
 - [ ] **VD-SKILL.5.6, VD-05.5** Item `[detail spesifik diperlukan]` yang masih terbuka sudah dilaporkan.
 
-## Auto-Clarity saat Pelaporan (VD-08.6)
+## Keputusan Akhir (VD-08.6)
 
-Untuk konteks keamanan, ketidaksetujuan arsitektur dengan penilai, dan konteks onboarding pembaca baru, laporkan temuan sebagai paragraf penuh yang menjelaskan konteks dan konsekuensinya, bukan daftar temuan yang ringkas. Runner yang menuntut baris status tetap dipatuhi apa adanya (VD-SKILL.7.6), dan kejelasan penuh pada konteks ini tidak pernah mengalahkan larangan fabrikasi pada VD-SKILL.5.1.
-
-## Keputusan Akhir (VD-08.7)
-
-- Semua item daftar periksa terpenuhi dan tidak ada temuan bermakna yang tersisa: dokumen selesai. Revisi berhenti di titik ini; versi terbaik, bukan versi sempurna, adalah targetnya.
+- Semua item Delivery Gate terpenuhi dan tidak ada temuan bermakna yang tersisa: dokumen selesai dan revisi berhenti mengikuti aturan berhenti kanonis di VD-SKILL.4 (tidak diulang di sini).
 - Masih ada temuan: laporkan per item dengan lokasinya, tingkatkan hanya bagian yang ditandai, lalu ulangi Comparative Review untuk bagian itu saja.
 - Putusan "sudah baik sejak awal, tidak diubah" untuk suatu bagian adalah keputusan akhir yang sah dan dicatat apa adanya.

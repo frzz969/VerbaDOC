@@ -42,19 +42,19 @@ Menetapkan bahasa dokumen formal, melindungi frasa akademik yang wajar dari peng
 ## Larangan Gaya (VD-02.5)
 
 - Tanpa tanda pisah panjang. Pakai koma, titik, titik dua, atau tanda kurung.
-- Tanpa tanda minus untuk besaran yang bisa ditulis kata. Contoh ilustrasi: tulis "Rp4 juta di bawah anggaran", bukan "-Rp4 juta".
+- Tanpa notasi minus yang redundan untuk besaran yang sudah jelas dari kata di sekitarnya. Contoh ilustrasi: tulis "Rp4 juta di bawah anggaran", bukan "-Rp4 juta". Nilai negatif matematis tetap sah bila tandanya memang membawa makna, misalnya defisit, selisih pengukuran, atau suhu di bawah nol, dan dijelaskan bila konteksnya bisa ambigu.
 - Tanpa istilah operasi internal yang tidak dikenal penilai. Contoh: "kick-off meeting" diganti "pertemuan pertama proyek".
 - Tanpa kata dan frasa pengisi AI bila berulang atau tidak membawa informasi: "sangat penting untuk dicatat", "perlu digarisbawahi", "pada akhirnya", "secara keseluruhan" (bila tidak merangkum), "langkah maju yang signifikan". Satu kemunculan pada tempat yang memang perlu penekanan boleh dipertahankan.
 - Tanpa kata mutiara pemasaran tanpa bukti: "terobosan", "revolusioner", "mulus", "komprehensif" (tanpa menyebut isinya), "holistik" (tanpa menyebut cakupannya), "menunjukkan komitmen". Ganti dengan sifat yang bisa diukur atau hapus.
 - Penghindaran kopula (berfungsi sebagai, bertindak sebagai, merupakan representasi dari) hanya menjadi temuan bila polanya berulang dan ada bentuk langsung yang natural. Satu frasa kopula formal dalam kalimat yang jelas bukan pelanggaran.
 - Tanpa frasa -ing tempelan yang tidak membawa informasi: "...dalam rangka memastikan...", "...sekaligus menunjukkan...". Hapus, atau jadikan kalimat sendiri bila isinya nyata.
-- Tanpa paralelisme negatif yang dipaksakan: "bukan hanya X, melainkan Y". Tulis Y langsung bila maksudnya memang Y.
-- Tanpa penanda otoritas persuasi: "pada intinya", "sebenarnya pertanyaannya", "hal yang benar-benar penting adalah". Tulis langsung halnya.
-- Tanpa pengantar panggung: "mari kita bahas", "berikut penjelasan mengenai", "tanpa berlama-lama". Mulai dari isi.
+- Tanpa paralelisme negatif bila berulang atau tidak membawa informasi: "bukan hanya X, melainkan Y". Tulis Y langsung bila maksudnya memang Y; satu kemunculan yang nyata-nyata mempertajam kontras bukan pelanggaran.
+- Tanpa penanda otoritas persuasi bila berulang atau tidak membawa informasi: "pada intinya", "sebenarnya pertanyaannya", "hal yang benar-benar penting adalah". Tulis langsung halnya; penilaian mengikuti frekuensi, konteks, dan kombinasi seperti VD-02.2.
+- Tanpa pengantar panggung bila berulang atau tidak membawa informasi: "mari kita bahas", "berikut penjelasan mengenai", "tanpa berlama-lama". Mulai dari isi; satu frasa penghubung penunjuk struktur yang wajar bukan pelanggaran.
 - Tanpa atribusi samar: "para ahli berpendapat", "laporan industri menunjukkan", "dipercayai secara luas". Sebut sumbernya atau hapus klaimnya.
 - Tanpa penghindaran berlebih yang melemahkan kalimat tegas asli, dan tanpa memperkuat kalimat datar tanpa alasan. Nada penulis asli dipertahankan.
 
-## Contoh Pembedaan yang Benar
+## Contoh Pembedaan yang Benar (VD-02.6)
 
 - Buruk (penggantian massal): mengubah seluruh kemunculan kata formal di naskah menjadi padanan santai. Hasilnya register rusak dan makna bergeser.
 - Benar: membiarkan frasa formal yang muncul wajar, dan hanya memperbaiki kalimat yang polanya berulang, ambigu, atau terlalu generik, dengan tetap formal.

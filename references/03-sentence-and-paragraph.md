@@ -54,8 +54,8 @@ Pembersihan redundansi tidak boleh menghapus kualifikasi yang bermakna (syarat, 
 Contoh berikut ilustrasi pola kalimat, bukan data nyata.
 
 - ❌ Buruk (parataxis dan tidak efektif): "Data masuk. Petugas memeriksa. Berkas disetujui. Pasien dipanggil." Empat kalimat pendek tanpa hubungan yang dinyatakan; pembaca harus menebak urutan sebab akibatnya.
-- ✅ Baik: "Setelah petugas memeriksa berkas yang masuk, berkas disetujui dan pasien dipanggil ke ruang layanan." Urutan dan hubungan antar peristiwa dinyatakan dalam satu kalimat yang utuh.
+- ✅ Baik: "Setelah petugas memeriksa data yang masuk, berkas disetujui dan pasien dipanggil." Urutan dan hubungan antar peristiwa yang sama dinyatakan dalam satu kalimat yang utuh, tanpa menambahkan tujuan atau detail baru.
 - ❌ Buruk (kohesi formal tanpa koherensi): "Oleh karena itu, selain itu, dengan demikian pendaftaran berjalan lancar." Kata penghubung menumpuk tetapi makna melompat; tidak jelas apa yang menjadi sebab apa.
-- ✅ Baik: "Karena berkas diperiksa lebih dulu sebelum disetujui, proses pendaftaran tidak lagi terhambat di loket." Konjungsi tunggal yang tepat membawa hubungan sebab yang jelas.
+- ✅ Baik: "Dengan demikian, pendaftaran berjalan lancar [detail spesifik diperlukan: sebab persisnya dari kalimat sebelumnya]." Proposisi "pendaftaran berjalan lancar" sama dengan versi buruk; konjungsi ditunggalkan dan sebab yang hilang ditandai, bukan dikarang mekanisme baru.
 - ❌ Buruk (redundansi): "Beberapa temuan-temuan tersebut di atas menunjukkan hal tersebut di atas."
 - ✅ Baik: "Beberapa temuan tersebut menunjukkan pola yang sama."

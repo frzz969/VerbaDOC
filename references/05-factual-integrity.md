@@ -6,16 +6,20 @@ Menjamin setiap angka dan klaim bisa dipertanggungjawabkan, dan fakta asli naska
 
 ## Aturan Angka (VD-05.1)
 
-- Setiap angka wajib punya sumber dan tahun.
-- Setiap angka wajib diberi label asal: pencatatan resmi, model/simulasi, pengukuran langsung, survei, atau estimasi. Jangan menyajikan angka model seolah hasil pencatatan.
-- Klaim maksimum wajib bersyarat. Pola yang benar: "hingga 70 persen pada skenario tertentu". Pola yang salah: "hingga 70 persen" tanpa keterangan skenario atau syaratnya.
+Ruang lingkup aturan di bagian ini adalah klaim empiris eksternal: angka yang dikutip atau diambil dari sumber luar. Data hasil hitung sendiri, data primer penulis, dan data dari buku yang memang menjadi sumber utama penulis dikecualikan dari kewajiban sumber eksternal, asalkan asal-usulnya dapat ditelusur ke metode dan catatan penulis sendiri; data semacam itu tidak boleh dipoles menjadi seolah berasal dari sumber eksternal.
+
+- Untuk klaim empiris eksternal: setiap angka wajib punya sumber dan tahun.
+- Untuk klaim empiris eksternal: setiap angka wajib diberi label asal: pencatatan resmi, model/simulasi, pengukuran langsung, survei, atau estimasi. Jangan menyajikan angka model seolah hasil pencatatan.
+- Klaim maksimum wajib bersyarat. Pola yang benar (ilustrasi pola, X adalah placeholder bukan angka nyata): "hingga X persen pada skenario tertentu". Pola yang salah: "hingga X persen" tanpa keterangan skenario atau syaratnya.
 - Angka harus bisa dinilai penilai: beri konteks skala atau pembanding yang relevan dan bisa dibuktikan.
 - Hindari perbandingan yang tidak bisa dibuktikan. Bila membandingkan, sebutkan basis dan periodenya.
-- Bila ragu antara dua angka, pilih yang lebih konservatif dan catat alasannya bila diminta.
+- Bila dua angka empiris bertentangan, laporkan keduanya beserta sumber dan label asalnya. Jangan memilih salah satu diam-diam; pilihan hanya boleh diambil bila alasannya tertulis dan dapat diperiksa penilai.
+
+Bedanya dengan VD-05.3: aturan di sini mengatur angka yang baru diambil dari sumber luar saat menulis. VD-05.3 mengatur angka yang sudah ada di naskah asli saat merevisi, yang tidak boleh diubah sama sekali.
 
 ## Verifikasi Sumber (VD-05.2)
 
-- Klaim hanya boleh dipakai bila kalimat pendukungnya benar-benar ada di abstrak atau teks penuh sumber. Judul saja tidak cukup.
+- Klaim empiris eksternal hanya boleh dipakai bila kalimat pendukungnya benar-benar ada di abstrak atau teks penuh sumber. Judul saja tidak cukup.
 - Baca abstrak sumber, bukan hanya judulnya.
 - Bila abstrak berbeda dengan ingatan, ringkasan orang lain, atau draf awal, abstrak yang menang.
 - Angka yang tidak bisa diverifikasi diganti temuan terverifikasi, walaupun kurang menohok. Bila tidak ada pengganti, lunakkan klaimnya atau hapus.
@@ -58,3 +62,10 @@ Dalam laporan tentang teks (diagnosis, evaluasi, laporan revisi):
 - Gunakan confidence rendah/sedang/tinggi untuk tingkat keyakinan penilaian.
 - Dilarang: "100% AI", "pasti", "dijamin lolos detektor", "bebas AI", atau jaminan hasil apa pun atas teks.
 - Putusan "tidak ditemukan masalah" dan "sudah baik, tidak perlu diubah" adalah hasil positif yang sah, bukan kegagalan memeriksa.
+
+## Contoh Buruk dan Baik (VD-05.7)
+
+Contoh berikut ilustrasi pola pelabelan, bukan data nyata; angka dan sumber pada naskah nyata harus sesuai sumber aslinya.
+
+- ❌ Buruk: "Kunjungan naik 40 persen." Tidak ada periode, sumber, maupun label asal; penilai tidak bisa memeriksa angka ini.
+- ✅ Baik: "Kunjungan naik 40 persen pada paruh pertama 2025, menurut data pencatatan resmi [contoh pola: pada naskah nyata, isi sumber dan periodenya sesuai sumber asli]." Periode dan label asal dinyatakan, tanpa mengubah angka dari sumbernya.

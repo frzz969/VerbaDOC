@@ -27,12 +27,12 @@ Aturan pakainya: unsur yang ditandai wajib untuk genre itu harus terpenuhi; unsu
 
 - Apa: masalah, tujuan, atau pokok bahasan dalam satu kalimat.
 - Siapa: aktor utama dan pihak bertanggung jawab, dengan peran atau nama yang bisa dicek bila relevan.
-- Di mana: minimal satu nama tempat spesifik bila dokumen menyangkut lokasi, bukan hanya nama wilayah besar.
-- Kapan: minimal satu tahun atau tanggal yang bisa dicek untuk data/peristiwa utama.
+- Di mana: minimal satu nama tempat spesifik bila dokumen menyangkut lokasi, bukan hanya nama wilayah besar, bila relevan dan dapat dirumuskan tanpa mengarang.
+- Kapan: minimal satu tahun atau tanggal yang bisa dicek untuk data/peristiwa utama, bila relevan dan dapat dirumuskan tanpa mengarang.
 - Mengapa: sebab dinyatakan, bukan hanya gejala.
 - Bagaimana: mekanisme, metode, atau langkah kerja dinyatakan, bukan hanya imbauan.
 
-Apa, mengapa, dan bagaimana hampir selalu wajib. Unsur lain wajib bila relevan dengan genre (lihat tabel di atas); bila suatu unsur memang tidak cocok, alasan pengecualiannya jelas dari isi dokumen.
+Apa, mengapa, dan bagaimana hampir selalu wajib. Unsur lain wajib bila relevan dengan genre (lihat tabel di atas); bila suatu unsur memang tidak cocok, alasan pengecualiannya jelas dari isi dokumen. Kualifikasi "bila relevan dan dapat dirumuskan tanpa mengarang" berlaku untuk unsur tempat dan waktu: unsur itu tidak boleh diisi dengan tempat atau tanggal karangan hanya demi memenuhi daftar ini.
 
 ## Struktur Dokumen (VD-04.3)
 

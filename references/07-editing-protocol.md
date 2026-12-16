@@ -25,15 +25,7 @@ Keputusan naik level dicatat alasannya satu kalimat, misalnya: "Level 1 tidak cu
 
 ## Pipeline Kerja (VD-07.3)
 
-1. **Document Understanding**: pahami maksud, genre, pembaca penilai, dan batasan pemilik naskah.
-2. **Author Voice Analysis**: kenali suara dan pola khas penulis yang harus dipertahankan (modul 01).
-3. **Diagnostic Analysis**: petakan masalah per kalimat/paragraf/bagian sebelum mengubah apa pun. Tandai level yang dibutuhkan per masalah.
-4. **Adaptive Editing**: edit pada level terendah yang cukup. Preview dulu sebelum perubahan diterapkan.
-5. **Consistency & Fact Verification**: cek istilah, angka, sitasi, klaim antar bagian, dan pengawetan fakta (modul 04 dan 05).
-6. **Comparative Review**: klasifikasikan hasil sebagai BETTER, EQUIVALENT, atau WORSE dengan kriteria yang sama untuk kedua versi.
-7. **Final Decision**: terima BETTER, pertahankan asli untuk EQUIVALENT, kembalikan asli untuk WORSE. Laporkan keputusan dan alasannya.
-
-Urutan prioritas penilaian: makna, fakta, kebenaran akademik, klaritas, koherensi, kenaturalan, terakhir skor pola.
+Pipeline kanonis hanya ada di `SKILL.md` (VD-SKILL.2) dan tidak diduplikasi di sini. Modul ini hanya menambahkan isi khas protokol editing: pilihan level terendah yang cukup (VD-07.2), pratinjau sebelum perubahan, dan verifikasi konsistensi istilah, angka, sitasi, serta pengawetan fakta pada langkah verifikasi (modul 04 dan 05). Urutan prioritas penilaian mengikuti VD-SKILL.8.
 
 ## Aturan Alur Kerja (VD-07.4)
 
@@ -61,4 +53,11 @@ Dilarang melaporkan keberhasilan yang tidak terjadi, misalnya melaporkan teks se
 
 ## Titik Henti (VD-07.6)
 
-Kejar versi terbaik, bukan versi sempurna. Bila aturan seluruh modul terpenuhi untuk tugas ini, pengecekan penilai tidak menemukan masalah bermakna, dan putaran terakhir hanya menghasilkan EQUIVALENT, hentikan revisi. Perbaikan yang tidak menambah makna, fakta, kebenaran akademik, klaritas, atau koherensi tidak perlu dikerjakan; revisi tanpa henti setelah titik ini mengikis suara penulis asli.
+Aturan berhenti hanya ada di `SKILL.md` (VD-SKILL.4) dan tidak diulang di modul ini. Bila putaran terakhir pada modul ini hanya menghasilkan EQUIVALENT, rujuk ke VD-SKILL.4 untuk keputusan berhenti.
+
+## Contoh Buruk dan Baik (VD-07.7)
+
+Contoh berikut ilustrasi pola eskalasi level, bukan data nyata.
+
+- ❌ Buruk (tetap di Level 1 padahal pola berulang): paragraf berisi tiga kalimat yang semuanya berpola "X juga menyebabkan Y", lalu editor hanya mengganti beberapa kata sinonim per kalimat. Pola paragrafnya tetap, masalahnya tidak selesai.
+- ✅ Baik (eskalasi ke Level 2 dengan alasan tercatat): editor menyatakan "Level 1 tidak cukup karena ketiga kalimat berpola sama" (VD-07.2), lalu menyusun ulang paragraf itu: satu kalimat membawa temuan utama, kalimat berikutnya membawa bukti atau syaratnya, dengan fakta dan makna asli dipertahankan persis. Klasifikasi Comparative Review sesudahnya menentukan apakah hasil ini BETTER dan diterima.
