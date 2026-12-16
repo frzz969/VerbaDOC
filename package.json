@@ -1,0 +1,40 @@
+{
+  "name": "verbadoc",
+  "version": "1.0.0",
+  "description": "VerbaDOC: global document writing and humanizing skill for AI agents. Canonical SKILL.md plus references/ modules and per-platform pointer adapters.",
+  "bin": {
+    "verbadoc": "cli/install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "references",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "GEMINI.md",
+    "cli"
+  ],
+  "keywords": [
+    "ai-skill",
+    "claude-code",
+    "codex",
+    "cursor",
+    "gemini-cli",
+    "opencode",
+    "windsurf",
+    "humanize",
+    "anti-slop",
+    "academic-writing"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/frzz969/VerbaDOC.git"
+  },
+  "homepage": "https://github.com/frzz969/VerbaDOC#readme",
+  "bugs": {
+    "url": "https://github.com/frzz969/VerbaDOC/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
