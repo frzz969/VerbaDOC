@@ -4,7 +4,7 @@
 
 Mengatur cara mengedit: sesedikit mungkin, pada level yang paling rendah yang cukup, dengan verifikasi sesudahnya. Modul ini menggantikan alur kerja lama dan menyatu dengan loop verifikasi BETTER/EQUIVALENT/WORSE.
 
-## Prinsip Edit Minimal
+## Prinsip Edit Minimal (VD-07.1)
 
 - Sentuh hanya kalimat atau paragraf yang bermasalah. Kalimat yang sudah baik dipertahankan persis.
 - Dua kalimat bermasalah berarti dua kalimat yang disentuh, bukan satu dokumen ditulis ulang.
@@ -12,7 +12,7 @@ Mengatur cara mengedit: sesedikit mungkin, pada level yang paling rendah yang cu
 - Prioritas perbaikan: masalah nyata dulu, bagian baik dipertahankan, makna dan fakta tidak boleh rusak dalam prosesnya.
 - Kualitas lebih tinggi daripada skor pola apa pun. Versi yang natural dan akurat dipilih walaupun skornya tidak sebaik versi yang rusak.
 
-## Level Pengeditan Adaptif (0 sampai 3)
+## Level Pengeditan Adaptif (0 sampai 3) (VD-07.2)
 
 Pilih level terendah yang cukup untuk masalah yang ditemukan. Naik level hanya bila level di bawahnya terbukti tidak menyelesaikan masalah.
 
@@ -23,7 +23,7 @@ Pilih level terendah yang cukup untuk masalah yang ditemukan. Naik level hanya b
 
 Keputusan naik level dicatat alasannya satu kalimat, misalnya: "Level 1 tidak cukup karena tiga kalimat pertama mengulang pola yang sama".
 
-## Pipeline Kerja
+## Pipeline Kerja (VD-07.3)
 
 1. **Document Understanding**: pahami maksud, genre, pembaca penilai, dan batasan pemilik naskah.
 2. **Author Voice Analysis**: kenali suara dan pola khas penulis yang harus dipertahankan (modul 01).
@@ -35,7 +35,7 @@ Keputusan naik level dicatat alasannya satu kalimat, misalnya: "Level 1 tidak cu
 
 Urutan prioritas penilaian: makna, fakta, kebenaran akademik, klaritas, koherensi, kenaturalan, terakhir skor pola.
 
-## Aturan Alur Kerja
+## Aturan Alur Kerja (VD-07.4)
 
 - Preview dulu. Jangan langsung mengedit.
 - Jangan mengedit tanpa instruksi.
@@ -47,7 +47,7 @@ Urutan prioritas penilaian: makna, fakta, kebenaran akademik, klaritas, koherens
 - Bila arahan pemilik naskah meminta pola yang dilarang VerbaDOC, sebutkan polanya dan aturannya, lalu tanyakan: dipertahankan atau dihapus. Catat jawabannya dalam satu baris. Jangan mengikuti diam-diam, jangan menolak diam-diam.
 - Iterasi dibatasi: bila putaran revisi sudah tidak menghasilkan BETTER yang bermakna, berhenti. Jangan mengulang perbaikan tanpa batas demi mengejar skor.
 
-## Pelaporan Hasil Edit
+## Pelaporan Hasil Edit (VD-07.5)
 
 Laporan per putaran perubahan berisi:
 
@@ -59,6 +59,6 @@ Laporan per putaran perubahan berisi:
 
 Dilarang melaporkan keberhasilan yang tidak terjadi, misalnya melaporkan teks sebagai berhasil dirapikan ketika Comparative Review justru menolaknya.
 
-## Titik Henti
+## Titik Henti (VD-07.6)
 
 Kejar versi terbaik, bukan versi sempurna. Bila aturan seluruh modul terpenuhi untuk tugas ini, pengecekan penilai tidak menemukan masalah bermakna, dan putaran terakhir hanya menghasilkan EQUIVALENT, hentikan revisi. Perbaikan yang tidak menambah makna, fakta, kebenaran akademik, klaritas, atau koherensi tidak perlu dikerjakan; revisi tanpa henti setelah titik ini mengikis suara penulis asli.

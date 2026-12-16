@@ -4,11 +4,11 @@
 
 Menilai naskah selesai dari sudut penilai dokumen dalam satu lensa saja, dengan bobot tanda yang benar, dan menutup pekerjaan dengan keputusan akhir yang jujur.
 
-## Lensa Penilai
+## Lensa Penilai (VD-08.1)
 
 Nilai naskah sebagai dosen pembimbing atau penguji yang memeriksa dengan teliti dan bisa membuka sumber. Tulis temuan, bukan hanya skor atau label lolos. Satu lensa ini yang dipakai; tidak ada lensa pembaca lain dan tidak ada persona wartawan.
 
-## Bobot Tanda (dari yang terberat ke terlemah)
+## Bobot Tanda (dari yang terberat ke terlemah) (VD-08.2)
 
 1. **Terberat: fakta karangan dan sumber yang tidak ada.** Angka tanpa sumber, kutipan yang tidak bisa dibuka, klaim kepatuhan tanpa bukti. Temuan kelas ini menggugurkan kepercayaan pada seluruh naskah, bukan hanya kalimatnya.
 2. **Berat: kontradiksi dan konsistensi rusak.** Angka berubah antar bagian, kesimpulan melebihi bukti, definisi kunci bergeser makna.
@@ -18,7 +18,7 @@ Nilai naskah sebagai dosen pembimbing atau penguji yang memeriksa dengan teliti 
 
 Bobot ini menentukan urutan perbaikan: perbaiki yang terberat dulu. Naskah dengan kata mudah tetapi angka karangan lebih buruk daripada naskah dengan kata sulit tetapi semua klaimnya bisa dibuka sumbernya.
 
-## Pertanyaan Penilaian
+## Pertanyaan Penilaian (VD-08.3)
 
 - Apakah kontribusi atau kebaruan dokumen bisa disebut dalam satu kalimat?
 - Apakah metode dan mekanisme cukup jelas untuk diperiksa atau direplikasi penilai lain?
@@ -33,28 +33,34 @@ Bobot ini menentukan urutan perbaikan: perbaiki yang terberat dulu. Naskah denga
 - Apakah ada pengulangan semantik, lompatan logis, atau rekomendasi yang tidak berasal dari temuan (modul 06)?
 - Apakah tingkat formalitas konsisten di seluruh dokumen?
 
-## Format Laporan Penilai
+## Format Laporan Penilai (VD-08.4)
 
 | Sudut Penilai | Skor | Temuan | Usul Perbaikan |
 |---|---|---|---|
 
 Isi skor hanya bila diminta pemilik naskah; temuan wajib ditulis dengan lokasi yang bisa diperiksa (bagian, paragraf, kalimat). Temuan tanpa lokasi tidak bisa ditindaklanjuti dan tidak dipakai.
 
-## Daftar Periksa Akhir Tingkat Dokumen
+## Delivery Gate: Daftar Periksa Akhir Tingkat Dokumen (VD-08.5)
 
-- [ ] Register formal utuh di seluruh dokumen: tanpa slang, typo disengaja, atau nada percakapan; frasa formal tunggal tidak diganti massal.
-- [ ] Tanpa tanda pisah panjang, sisa markup, frasa AI berulang, dan kata mutiara tanpa bukti.
-- [ ] Setiap kalimat revisi lulus gerbang Trismanto: lugas, tepat, jelas, hemat, utuh, sejajar; tanpa redundansi sinonim ganda atau jamak ganda.
-- [ ] Kohesi dan koherensi keduanya terjaga: tautan formal tepat dan makna mengalir; tidak ada paragraf yang bisa dipindah bebas.
-- [ ] 5W+1H terpenuhi sesuai genre pada tabel modul 04; struktur mengikuti logika genre, bukan templat paksa.
-- [ ] Konsistensi antar bagian terjaga: istilah, angka, singkatan, dan klaim sama di semua tempat; rujukan silang benar.
-- [ ] Setiap angka bersumber, bertahun, dan berlabel asal; klaim maksimum bersyarat; tidak ada kutipan atau data karangan; detail yang hilang ditandai, bukan dikarang.
-- [ ] Logika runtut: klaim, bukti, kausalitas, dan batas kesimpulan selaras; tidak ada kontradiksi atau rekomendasi yatim.
-- [ ] Level edit yang dipakai adalah yang terendah yang cukup; kalimat baik tidak tersentuh.
-- [ ] Comparative Review selesai: klasifikasi BETTER/EQUIVALENT/WORSE tercatat, versi WORSE sudah dikembalikan ke asli, bahasa laporan memakai "terindikasi/perlu ditinjau" dengan confidence, tanpa klaim pasti.
-- [ ] Item `[detail spesifik diperlukan]` yang masih terbuka sudah dilaporkan ke pemilik naskah.
+Satu baris per item, cukup sebutkan ID aturan yang diverifikasi. ID adalah label; teks aturannya ada di modul asal, tidak diduplikasi di sini. Bila satu item gagal, sebutkan ID-nya pada temuan agar bisa ditelusur 1-ke-1 ke aturan asalnya.
 
-## Keputusan Akhir
+- [ ] **VD-SKILL.5.4, VD-02.2** Register formal utuh; tanpa slang, typo disengaja, atau nada percakapan; frasa formal tunggal tidak diganti massal.
+- [ ] **VD-02.5** Tanpa tanda pisah panjang, sisa markup, frasa AI berulang, kata mutiara tanpa bukti.
+- [ ] **VD-03.1, VD-03.2** Setiap kalimat revisi lulus gerbang Trismanto; tanpa redundansi sinonim ganda atau jamak ganda.
+- [ ] **VD-03.3, VD-04.4** Kohesi dan koherensi terjaga; tidak ada paragraf yang bisa dipindah bebas.
+- [ ] **VD-04.1, VD-04.2** 5W+1H terpenuhi sesuai genre; struktur mengikuti logika genre.
+- [ ] **VD-04.5** Konsistensi antar bagian terjaga; angka, istilah, singkatan, klaim, dan rujukan silang benar.
+- [ ] **VD-05.1, VD-05.2, VD-05.4** Setiap angka bersumber, bertahun, berlabel asal; klaim maksimum bersyarat; tanpa kutipan atau data karangan.
+- [ ] **VD-06.1, VD-06.2, VD-06.3** Logika runtut dari klaim ke kesimpulan; tanpa kontradiksi atau rekomendasi yatim.
+- [ ] **VD-07.1, VD-07.2** Level edit terendah yang cukup; kalimat baik tidak tersentuh.
+- [ ] **VD-SKILL.5.10, VD-SKILL.8, VD-05.6** Comparative Review selesai; BETTER/EQUIVALENT/WORSE tercatat; versi WORSE dikembalikan; bahasa laporan terindikasi/perlu ditinjau dengan confidence, tanpa klaim pasti.
+- [ ] **VD-SKILL.5.6, VD-05.5** Item `[detail spesifik diperlukan]` yang masih terbuka sudah dilaporkan.
+
+## Auto-Clarity saat Pelaporan (VD-08.6)
+
+Untuk konteks keamanan, ketidaksetujuan arsitektur dengan penilai, dan konteks onboarding pembaca baru, laporkan temuan sebagai paragraf penuh yang menjelaskan konteks dan konsekuensinya, bukan daftar temuan yang ringkas. Runner yang menuntut baris status tetap dipatuhi apa adanya (VD-SKILL.7.6), dan kejelasan penuh pada konteks ini tidak pernah mengalahkan larangan fabrikasi pada VD-SKILL.5.1.
+
+## Keputusan Akhir (VD-08.7)
 
 - Semua item daftar periksa terpenuhi dan tidak ada temuan bermakna yang tersisa: dokumen selesai. Revisi berhenti di titik ini; versi terbaik, bukan versi sempurna, adalah targetnya.
 - Masih ada temuan: laporkan per item dengan lokasinya, tingkatkan hanya bagian yang ditandai, lalu ulangi Comparative Review untuk bagian itu saja.

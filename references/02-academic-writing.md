@@ -4,7 +4,7 @@
 
 Menetapkan bahasa dokumen formal, melindungi frasa akademik yang wajar dari penggantian massal, dan melarang pola gaya yang menjadi tanda teks mesin.
 
-## Sepuluh Prinsip Bahasa
+## Sepuluh Prinsip Bahasa (VD-02.1)
 
 1. Sesuai untuk penilai: register akademik/profesional sesuai jenis dokumen, istilah bidang dipakai wajar, tanpa bahasa promosi.
 2. Istilah umum bila mungkin. Istilah teknis wajib dijelaskan sekali pada kemunculan pertama (bagian Istilah Teknis di modul ini).
@@ -17,7 +17,7 @@ Menetapkan bahasa dokumen formal, melindungi frasa akademik yang wajar dari peng
 9. Tulisan menyentuh kenyataan yang relevan dengan dokumennya: dampak, biaya, risiko, metode, konsekuensi nyata.
 10. Terdengar ditulis manusia yang paham materinya, dengan suara penulis yang konsisten.
 
-## Guardrail Frasa Formal: Frekuensi, Konteks, Kombinasi
+## Guardrail Frasa Formal: Frekuensi, Konteks, Kombinasi (VD-02.2)
 
 - Frasa formal akademik yang muncul wajar BUKAN slop: "penelitian ini bertujuan untuk", "dengan demikian", "berdasarkan hasil penelitian", "merupakan", "terdapat", "dapat", "oleh karena itu", "memanfaatkan".
 - Dilarang penggantian massal: merupakan menjadi adalah, dapat menjadi kata santai yang menurunkan register, terdapat menjadi ada, memanfaatkan menjadi pakai, secara massal di seluruh naskah. Ganti hanya bila konteks kalimat tertentu mendukung dan register formal tetap terjaga.
@@ -25,21 +25,21 @@ Menetapkan bahasa dokumen formal, melindungi frasa akademik yang wajar dari peng
 - Pengulangan istilah teknis yang memang dituntut topiknya tidak apa-apa. Jangan mengganti istilah yang sama dengan sinonim bergantian demi variasi semu.
 - Jangan menyerang kata sulit sebagai tanda. Kata sulit yang tepat secara teknis adalah tanda penguasaan, bukan tanda mesin.
 
-## Diksi
+## Diksi (VD-02.3)
 
 - Pilih kata spesifik untuk presisi, bukan kata umum yang kabur. Misalnya "menunda pembayaran 14 hari" lebih kuat daripada "mengalami keterlambatan" (angka pada contoh ini ilustrasi).
 - Jangan menggeser diksi denotatif formal menjadi konotasi santai/percakapan saat merevisi. "Melakukan pemeriksaan" tetap "melakukan pemeriksaan", bukan frasa santainya.
 - Kata yang maknanya bergantung konteks dan mudah tertukar (misalnya interferensi/inferensi, syarat/sarat) tidak boleh ditebak. Tandai untuk ditinjau penilai bila maksud penulis tidak jelas dari kalimatnya.
 - Sinonim tidak identik. Meneliti, mengamati, mengkaji, dan memeriksa membawa nuansa dan objek yang berbeda. Tukar hanya bila maknanya sama di konteks itu.
 
-## Istilah Teknis
+## Istilah Teknis (VD-02.4)
 
 - Istilah teknis dijelaskan sekali pada kemunculan pertama, dalam frasa pendek. Pola contoh dari dokumen sistem informasi: "webhook (panggilan otomatis dari satu sistem ke sistem lain setiap kali sebuah peristiwa terjadi, misalnya pembayaran selesai)".
 - Singkatan ditulis kepanjangannya pada kemunculan pertama, misalnya "API (antarmuka pemrograman aplikasi)", lalu dipakai terus.
 - Setelah dijelaskan, pakai istilahnya terus. Jangan menjelaskan ulang dan jangan berganti padanan di tengah jalan.
 - Bila istilah tidak bisa dijelaskan dalam satu frasa pendek, jelaskan dalam satu kalimat tepat sesudah kemunculan pertamanya. Jangan menumpuk tiga istilah teknis baru dalam satu kalimat.
 
-## Larangan Gaya
+## Larangan Gaya (VD-02.5)
 
 - Tanpa tanda pisah panjang. Pakai koma, titik, titik dua, atau tanda kurung.
 - Tanpa tanda minus untuk besaran yang bisa ditulis kata. Contoh ilustrasi: tulis "Rp4 juta di bawah anggaran", bukan "-Rp4 juta".

@@ -4,7 +4,7 @@
 
 Menyesuaikan struktur dengan jenis dokumen, menjaga kelengkapan isi sesuai genre, dan memastikan konsistensi di seluruh bagian.
 
-## Adaptasi Genre (Tabel Periksa)
+## Adaptasi Genre (Tabel Periksa) (VD-04.1)
 
 Isi wajib berubah menurut genre. Tabel ini adalah daftar periksa, bukan templat yang harus diikuti sampai ke urutan butirnya.
 
@@ -23,7 +23,7 @@ Isi wajib berubah menurut genre. Tabel ini adalah daftar periksa, bukan templat 
 
 Aturan pakainya: unsur yang ditandai wajib untuk genre itu harus terpenuhi; unsur yang tidak relevan dengan genre tidak dipaksakan hanya karena ada di templat. Jangan mengisi sel yang memang kosong untuk genre tersebut dengan karangan.
 
-## Kelengkapan 5W+1H per Jenis Dokumen
+## Kelengkapan 5W+1H per Jenis Dokumen (VD-04.2)
 
 - Apa: masalah, tujuan, atau pokok bahasan dalam satu kalimat.
 - Siapa: aktor utama dan pihak bertanggung jawab, dengan peran atau nama yang bisa dicek bila relevan.
@@ -34,14 +34,14 @@ Aturan pakainya: unsur yang ditandai wajib untuk genre itu harus terpenuhi; unsu
 
 Apa, mengapa, dan bagaimana hampir selalu wajib. Unsur lain wajib bila relevan dengan genre (lihat tabel di atas); bila suatu unsur memang tidak cocok, alasan pengecualiannya jelas dari isi dokumen.
 
-## Struktur Dokumen
+## Struktur Dokumen (VD-04.3)
 
 - Urutan bagian mengikuti logika isi genre itu, bukan urutan templat yang dipaksakan. Hasil sebelum pembahasan adalah cacat struktur untuk laporan penelitian, tetapi urutan itu wajar untuk laporan kegiatan kronologis.
 - Judul bagian dan subjudul harus mencerminkan isi di bawahnya, bukan mengulang judul dengan kata lain dan bukan frasa kosong.
 - Pendahuluan membuka pertanyaan atau tujuan yang dijawab kesimpulan. Kesimpulan yang menjawab pertanyaan yang tidak pernah diajukan adalah cacat struktur.
 - Bila dokumen punya lampiran, tabel, atau gambar, rujuk dari badan teks dan bahas apa yang ditunjukkan rujukan itu, jangan biarkan rujukan menggantung tanpa pembahasan.
 
-## Alur dan Transisi
+## Alur dan Transisi (VD-04.4)
 
 - Setiap paragraf terhubung secara logis dengan paragraf sebelumnya. Tidak ada lompatan topik tanpa jembatan.
 - Jembatan boleh berupa konjungsi yang tepat, pengulangan kata kunci, atau pergeseran sudut yang jelas (masalah ke solusi, konsep ke bukti).
@@ -49,7 +49,7 @@ Apa, mengapa, dan bagaimana hampir selalu wajib. Unsur lain wajib bila relevan d
 - Paragraf terakhir sebuah bagian merangkum atau membuka ke bagian berikutnya.
 - Berlaku untuk semua bagian, termasuk daftar rekomendasi dan kesimpulan.
 
-## Konsistensi Antar Bagian (Cross-Section Consistency)
+## Konsistensi Antar Bagian (Cross-Section Consistency) (VD-04.5)
 
 - Istilah yang sama untuk hal yang sama di seluruh dokumen. Satu istilah dipilih, dijelaskan sekali, lalu dipakai konsisten dari awal sampai akhir.
 - Angka yang sama harus sama di abstrak, badan teks, tabel, gambar, dan kesimpulan. Perbedaan angka antar bagian adalah temuan serius, bukan variasi.
