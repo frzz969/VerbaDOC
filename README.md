@@ -1,193 +1,194 @@
 # VerbaDOC
 
-**Aturan Penulisan Dokumen — humanisasi dan penyuntingan dokumen agar jelas, akurat, dan tetap terdengar seperti penulis aslinya.**
+[![GitHub stars](https://img.shields.io/github/stars/frzz969/VerbaDOC?style=flat-square)](https://github.com/frzz969/VerbaDOC/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/frzz969/VerbaDOC?style=flat-square)](https://github.com/frzz969/VerbaDOC/network/members)
+[![GitHub issues](https://img.shields.io/github/issues/frzz969/VerbaDOC?style=flat-square)](https://github.com/frzz969/VerbaDOC/issues)
+[![Last commit](https://img.shields.io/github/last-commit/frzz969/VerbaDOC?style=flat-square)](https://github.com/frzz969/VerbaDOC/commits)
+[![Repository size](https://img.shields.io/github/repo-size/frzz969/VerbaDOC?style=flat-square)](https://github.com/frzz969/VerbaDOC)
 
-VerbaDOC adalah skill penulisan dokumen global untuk AI agent dan coding assistant. Skill ini berlaku untuk semua jenis dokumen: skripsi, tesis, proposal, makalah, laporan, laporan akhir, kajian, dokumen resmi, dan tulisan profesional lain. Isi skill berada di satu file kanonis, `SKILL.md`, dengan pendalaman teknis di folder `references/`.
+A document-writing and humanizing skill for AI agents. VerbaDOC helps produce and revise academic and professional documents in Indonesian: reports, proposals, theses, papers, studies, and official documents. It does this without changing meaning, facts, citations, or the author's voice.
 
-> **Catatan:** Hasil revisi VerbaDOC adalah perbaikan kejelasan, struktur, dan ketepatan bahasa. VerbaDOC bukan alat untuk mengakali detektor AI, dan skor detektor apa pun tidak pernah diperlakukan sebagai bukti kepengarangan.
+## What is VerbaDOC?
 
-## ✨ Fitur
+VerbaDOC is an agent skill distributed as Markdown instructions. [`SKILL.md`](SKILL.md) is the single source of truth: core rules, workflow, and the reference-loading table. Detailed guidance lives in eight modules under [`references/`](references/), loaded on demand according to the task. Small pointer files for individual agent platforms point back to `SKILL.md` instead of duplicating its content.
 
-* ✍️ **Humanize Formal** — teks akademik yang terlalu generik dibuat lebih natural di dalam register formal yang sama
-* 🔊 **Author Voice Preservation** — suara dan kebiasaan penulis asli dipertahankan, bukan diganti gaya generik AI
-* 🔁 **Deteksi Repetisi Semantik** — pengulangan makna dan argumen terdeteksi, bukan hanya pengulangan kata
-* 🧭 **Audit Logika** — klaim, bukti, hubungan sebab-akibat, dan kesimpulan diperiksa satu per satu
-* 📏 **Kalimat Efektif** — kelugasan, ketepatan, kejelasan, kehematan, keutuhan, dan kesejajaran
-* 🧩 **Adaptive Editing** — level revisi dipilih paling rendah yang cukup, dari Level 0 (pertahankan teks) sampai Level 3 (struktural)
-* 🔒 **Anti-Fabricasi** — fakta, angka, sitasi, dan istilah tidak pernah dikarang atau diubah diam diam
-* 🧑‍🏫 **Sudut Penilai** — hasil akhir dinilai dari sudut pandang dosen atau penilai dokumen
+Humanizing, in this skill, means turning generic, pattern-heavy academic text into academic text that is more natural, specific, clear, and varied, in the same formal register. It never means making a formal document sound like a chat message.
 
-## 🚀 Instalasi
+## Core Philosophy
 
-### Cara cepat: npx dari GitHub
+- Accuracy before fluency.
+- Meaning before style.
+- Author voice before generic perfection.
+- Evidence before persuasion.
+- Minimal intervention before unnecessary rewriting.
+
+Every revision is verified against the original and classified as BETTER, EQUIVALENT, or WORSE. Only BETTER is accepted. EQUIVALENT keeps the original or the smallest possible change, and WORSE is rejected and restored.
+
+## Key Features
+
+- **Author voice preservation**: consistent habits of the original writer are kept; only generic machine patterns are targeted.
+- **Sentence and paragraph work**: a six-criterion effectiveness gate (directness, precision, clarity, economy, completeness, parallelism), redundancy cleaning, cohesion versus coherence, and paragraph-opening rules.
+- **Logical audit**: claim, evidence, causality, and conclusion limits checked per module, plus semantic repetition detection. The audit flags gaps; it never invents evidence to fill them.
+- **Factual integrity**: numbers keep their source, year, and origin label (recorded, modelled, measured, surveyed, estimated); facts, citations, and technical terms are preserved during revision, and missing detail is marked `[detail spesifik diperlukan]` instead of being invented.
+- **Adaptive editing levels 0 to 3**: from "change nothing" (Level 0, a valid outcome) to a bounded rewrite of one damaged section (Level 3), always the lowest level that solves the problem.
+- **Evaluator rubric**: a delivery gate whose items cite numbered rule IDs (`VD-...`), so every finding traces back to the exact rule it verifies.
+
+## How VerbaDOC Works
+
+`SKILL.md` runs a fixed pipeline for every writing or revision task:
+
+1. **Document Understanding**: purpose, document type, evaluator, and constraints.
+2. **Author Voice Analysis**: register and habits that must be preserved.
+3. **Diagnostic Analysis**: problems mapped per sentence or paragraph before anything changes.
+4. **Adaptive Editing**: the lowest sufficient editing level, previewed first.
+5. **Consistency and Fact Verification**: terminology, numbers, citations, and claims rechecked across sections.
+6. **Comparative Review**: original versus revision, classified BETTER, EQUIVALENT, or WORSE.
+7. **Final Decision**: accept, keep the original, or restore, with honest reporting.
+
+Reference modules are loaded by task type as defined in the Reference Loading Rules table in `SKILL.md`. For example, humanizing one paragraph loads modules 01, 02, 03, 05, and 07, while a full final-report evaluation loads 02, 03, 04, 05, 06, and 08.
+
+## Supported AI Agents and Compatibility
+
+`SKILL.md` at the repository root is canonical for every platform. Each platform gets a thin pointer, never a copy of the rules:
+
+| Platform | Entry point | How it reaches the canonical skill |
+|---|---|---|
+| OpenCode, Codex, generic agents | `AGENTS.md` | Pointer to `SKILL.md` and `references/` |
+| Claude Code | `CLAUDE.md`, `.claude/skills/VerbaDOC/SKILL.md` | Project instructions plus a discovery stub that points to the root `SKILL.md` |
+| Gemini CLI | `GEMINI.md`, `.gemini/skills/VerbaDOC/SKILL.md` | Project instructions plus a discovery stub |
+| Cursor | `.cursor/rules/VerbaDOC.mdc` | Rule pointer to the root `SKILL.md` |
+| Windsurf | `.windsurf/rules/VerbaDOC.md` | Rule pointer to the root `SKILL.md` |
+| Codex (skill directory) | `.codex/skills/VerbaDOC/SKILL.md` | Discovery stub pointing to the root `SKILL.md` |
+| OpenCode (skill directory) | `.opencode/skills/VerbaDOC/SKILL.md` | Discovery stub pointing to the root `SKILL.md` |
+
+On any conflict, the canonical root `SKILL.md` wins over adapters and reference modules.
+
+## Repository Structure
+
+```text
+VerbaDOC/
+├── SKILL.md                      Canonical skill: core rules, workflow, loading table
+├── README.md                     This file
+├── package.json                  Installer metadata (enables npx-from-GitHub)
+├── AGENTS.md                     Generic agent pointer
+├── CLAUDE.md                     Claude Code pointer
+├── GEMINI.md                     Gemini CLI pointer
+├── cli/
+│   └── install.js                Installer used by the npx command below
+├── references/
+│   ├── 01-human-writing.md       Natural writing, voice, rhythm, paragraph openings
+│   ├── 02-academic-writing.md    Formal register guardrails, diction, style bans
+│   ├── 03-sentence-and-paragraph.md  Sentence effectiveness, cohesion, coherence
+│   ├── 04-document-structure.md  Genre adaptation, 5W+1H, flow, consistency
+│   ├── 05-factual-integrity.md   Numbers, sourcing, fact preservation
+│   ├── 06-logical-analysis.md    Semantic repetition, logical reasoning audit
+│   ├── 07-editing-protocol.md    Editing levels 0 to 3, workflow, reporting
+│   └── 08-evaluation-rubric.md   Evaluator rubric and delivery gate
+├── .claude/skills/VerbaDOC/      Claude Code discovery stub
+├── .codex/skills/VerbaDOC/       Codex discovery stub
+├── .gemini/skills/VerbaDOC/      Gemini CLI discovery stub
+├── .opencode/skills/VerbaDOC/    OpenCode discovery stub
+├── .cursor/rules/                Cursor rule pointer
+└── .windsurf/rules/              Windsurf rule pointer
+```
+
+## Installation and Setup
+
+Requirements: Node.js 18 or later for the installer commands.
+
+Install into your agent's skill directory directly from GitHub. No account or login is required:
 
 ```bash
 npx -y github:frzz969/VerbaDOC verbadoc
 ```
 
-Perintah di atas menjalankan installer VerbaDOC langsung dari repository ini, tanpa perlu publish ke npm registry. Installer menyalin skill ke folder skill platform yang dipilih. Platform bawaan: `opencode`, `claude`, `gemini`, `codex`.
+Useful options (see `cli/install.js`):
 
 ```bash
-# semua platform
-npx -y github:frzz969/VerbaDOC verbadoc
+# Install for specific platforms only
+npx -y github:frzz969/VerbaDOC verbadoc --platform opencode,claude
 
-# satu platform saja
-npx -y github:frzz969/VerbaDOC verbadoc --platform opencode
-
-# lihat dulu tanpa menulis apa pun
+# Preview the copy destinations without writing anything
 npx -y github:frzz969/VerbaDOC verbadoc --dry-run
 
-# salin ke folder tujuan pilihan sendiri
-npx -y github:frzz969/VerbaDOC verbadoc --dest ./skills/VerbaDOC
+# Copy the skill folder to one exact destination
+npx -y github:frzz969/VerbaDOC verbadoc --dest ./my-skills/VerbaDOC
 ```
 
-### Cara jalan pintas: skills CLI
+Alternatively, install with the skills CLI:
 
 ```bash
 npx skills add frzz969/VerbaDOC
 ```
 
-### Cara manual: clone repository
+Or manually: clone the repository and copy this folder to your platform's skill directory (`~/.config/opencode/skills/VerbaDOC`, `~/.claude/skills/VerbaDOC`, `~/.gemini/skills/VerbaDOC`, or `~/.codex/skills/VerbaDOC`). For Cursor and Windsurf, copy the pointer file from `.cursor/rules/` or `.windsurf/rules/` into your project instead. Restart your agent afterwards so it discovers the skill.
 
-```bash
-git clone https://github.com/frzz969/VerbaDOC.git
-```
+Note: this package is not published to the npm registry. `package.json` exists so that `npx` can run the installer directly from GitHub.
 
-Lalu salin folder hasil clone, atau folder adapter platform yang sesuai, ke lokasi skill platformmu. Peta lokasi dan adapter ada di tabel Arsitektur di bawah.
+## Usage
 
-Setelah instalasi, restart agent agar skill baru terdeteksi.
-
-## 📦 Soal npm
-
-Instalasi VerbaDOC cukup lewat `npx` dari GitHub seperti di atas. Tidak perlu akun npm, tidak perlu login, dan tidak perlu publish ke npm registry. File `package.json` di repository ini hanya dipakai agar `npx` bisa menjalankan installer dari GitHub.
-
-## 🔄 Alur Sistem
+After installation, describe the task normally and mention VerbaDOC when you want its rules applied. Examples:
 
 ```text
-Dokumen Masuk
-   ↓
-Pahami Jenis, Tujuan, dan Penilai
-   ↓
-Analisis Suara Penulis
-   ↓
-Diagnosis: Bahasa, Fakta, Struktur, Logika
-   ↓
-Pilih Level Editing Paling Rendah yang Cukup
-   ↓
-Revisi Bagian yang Disetujui Saja
-   ↓
-Verifikasi Fakta dan Konsistensi Antarbab
-   ↓
-Bandingkan Asli vs Revisi (BETTER / EQUIVALENT / WORSE)
-   ↓
-Terima, Pertahankan Asli, atau Kembalikan Perubahan
-```
-
-## ✍️ Cara Pakai
-
-VerbaDOC aktif otomatis saat tugasnya menulis atau merevisi dokumen. Contoh permintaan:
-
-```text
-Humanize paragraf ini tanpa mengubah fakta dan sitasinya.
+Use VerbaDOC to revise this thesis chapter. Keep the author's voice and all citations unchanged.
 ```
 
 ```text
-Periksa logika bab ini: apakah kesimpulan benar benar didukung datanya?
+Humanize this paragraph with VerbaDOC at editing Level 1 only. Do not touch sentences that are already good.
 ```
 
 ```text
-Revisi proposal kegiatan ini, jaga register formalnya, edit seperlunya saja.
+Audit the logic of this proposal with VerbaDOC: check claims against evidence and flag anything unsupported. Do not add new data.
 ```
 
 ```text
-Evaluasi laporan akhir ini dari sudut pandang penilai.
+Evaluate this final report as a lecturer would, using VerbaDOC's delivery gate. List findings with their rule IDs.
 ```
 
-SKILL.md adalah pusat kendali. Agent membaca modul `references/` hanya yang diminta oleh Reference Loading Rules di dalamnya, jadi tugas kecil tidak membayar biaya membaca delapan modul penuh.
+Editing levels can be requested in the prompt: Level 0 (preserve as is), Level 1 (local fixes only), Level 2 (sentence and paragraph restructuring), Level 3 (bounded rewrite of one damaged section). If no level is requested, the agent chooses the lowest sufficient one and reports it.
 
-## 📁 Struktur Repository
+## Example: Before and After
 
-```text
-VerbaDOC/
-├── SKILL.md                          # Sumber kanonis, wajib dibaca
-├── references/
-│   ├── 01-human-writing.md           # Pola tulisan manusia, author voice
-│   ├── 02-academic-writing.md        # Register, diksi, istilah, sitasi
-│   ├── 03-sentence-and-paragraph.md  # Kalimat efektif, kohesi, koherensi
-│   ├── 04-document-structure.md      # Genre, sistematika, 5W+1H
-│   ├── 05-factual-integrity.md       # Fakta, angka, anti-fabricasi
-│   ├── 06-logical-analysis.md        # Penalaran dan repetisi semantik
-│   ├── 07-editing-protocol.md        # Level editing dan verifikasi
-│   └── 08-evaluation-rubric.md       # Rubrik penilai dan laporan temuan
-├── cli/
-│   └── install.js                    # Installer npx / npm
-├── .claude/skills/VerbaDOC/          # Stub discovery Claude Code
-├── .cursor/rules/                    # Rule pointer Cursor
-├── .gemini/skills/VerbaDOC/          # Stub discovery Gemini CLI
-├── .opencode/skills/VerbaDOC/        # Stub discovery OpenCode
-├── .codex/skills/VerbaDOC/           # Stub discovery Codex
-├── .windsurf/rules/                  # Rule pointer Windsurf
-├── AGENTS.md                         # Adapter generik / Codex / OpenCode
-├── CLAUDE.md                         # Adapter Claude Code
-├── GEMINI.md                         # Adapter Gemini CLI
-├── package.json                      # Manifest paket untuk npx
-└── README.md
-```
+One illustrative pair from [`references/03-sentence-and-paragraph.md`](references/03-sentence-and-paragraph.md) (parataxis, shown as a pattern example, not real data):
 
-## 🧩 Arsitektur
+> ❌ Bad: "Data masuk. Petugas memeriksa. Berkas disetujui. Pasien dipanggil."
+>
+> ✅ Good: "Setelah petugas memeriksa berkas yang masuk, berkas disetujui dan pasien dipanggil ke ruang layanan."
+>
+> The revision states the sequence and the relationships instead of leaving the reader to guess them.
 
-| Komponen | Fungsi |
-| -------- | ------ |
-| `SKILL.md` | Pusat kendali: misi, workflow, aturan inti, dan aturan pemuatan referensi |
-| `references/01` sampai `08` | Pendalaman per fungsi, dibaca sesuai kebutuhan tugas |
-| `cli/install.js` | Installer npx dan npm, menyalin skill ke folder platform |
-| `AGENTS.md`, `CLAUDE.md`, `GEMINI.md` | Adapter tipis per platform, hanya pointer ke SKILL.md |
-| Folder `.claude`, `.cursor`, `.gemini`, `.opencode`, `.codex`, `.windsurf` | Stub discovery agar agent menemukan skill di lokasi standarnya |
+Further Bad/Good pairs live in [`references/01-human-writing.md`](references/01-human-writing.md) and [`references/06-logical-analysis.md`](references/06-logical-analysis.md).
 
-Isi aturan tidak diduplikasi antar file. Semua adapter adalah pointer relatif ke `SKILL.md`, dan bila ada konflik, `SKILL.md` yang menang.
+## Configuration and Customization
 
-## 🌐 Kompatibilitas
+There is no configuration file. The available knobs are:
 
-| Platform | Cara menemukan VerbaDOC |
-| -------- | ----------------------- |
-| OpenCode | Folder `.opencode/skills/VerbaDOC/`, file `AGENTS.md`, atau installer `--platform opencode` |
-| Claude Code | Folder `.claude/skills/VerbaDOC/`, file `CLAUDE.md`, atau installer `--platform claude` |
-| Gemini CLI | Folder `.gemini/skills/VerbaDOC/`, file `GEMINI.md`, atau installer `--platform gemini` |
-| OpenAI Codex | Folder `.codex/skills/VerbaDOC/`, file `AGENTS.md`, atau installer `--platform codex` |
-| Cursor | Folder `.cursor/rules/` di dalam repository |
-| Windsurf | Folder `.windsurf/rules/` di dalam repository |
-| Agent generik lain | File `AGENTS.md` di root repository |
+- Installer flags: `--platform`, `--dest`, and `--dry-run` (see Installation).
+- Per-platform skill directories and pointer files listed under Repository Structure.
+- The Reference Loading Rules table in `SKILL.md`, which decides which modules load for which task. Edit that table, not the adapters, to change loading behavior.
+- Editing level requested in the prompt (0 to 3), per `references/07-editing-protocol.md`.
 
-## 🚧 Status
+To adapt the rules themselves, edit `SKILL.md` or the relevant reference module. Adapters are pointers and are never the place to change a rule.
 
-| Komponen | Status |
-| -------- | ------ |
-| SKILL.md kanonis | ✅ Active |
-| References 01-08 | ✅ Active |
-| Adapter Claude, Cursor, Gemini, OpenCode, Codex, Windsurf | ✅ Active |
-| Installer npx dari GitHub | ✅ Active |
+## Writing Principles and Quality Standards
 
-## 📚 Dokumentasi
+The full rule set is in `SKILL.md` and the reference modules. In brief: formal academic phrases that occur once and naturally are not violations and are never mass-replaced; patterns are judged by frequency, context, and combination. Superlative max-claims carry their conditions, numbers carry sources and origin labels, technical terms are defined once at first use, and invented perfection (slang, deliberate typos, forced anecdotes) is prohibited. Reports about text use honest language such as "indicated", "needs review", and low/medium/high confidence, never certainty claims about detectors.
 
-Dokumentasi skill tersedia di:
+## Limitations
 
-```text
-SKILL.md
-references/
-AGENTS.md
-```
+- VerbaDOC improves documents; it does not guarantee any detector score or outcome, and it never claims "100% AI" or equivalent verdicts about a text.
+- It is tuned for Indonesian academic and professional registers. Applying it to casual or social-media writing is out of scope.
+- Human judgment is still required: ambiguous meaning is flagged for the author or evaluator, not guessed.
+- References load on demand, so an agent that skips the loading table will miss relevant rules.
 
-## ⚠️ Limitasi
+## Contributing
 
-VerbaDOC tidak dapat menjamin hasil akhir apa pun dari detektor AI eksternal. Kualitas revisi tetap bergantung pada konteks dokumen, kelengkapan sumber, dan pemeriksaan manusia.
+Fork, branch, and open a pull request. Keep `SKILL.md` as the single source of truth: add rules to `SKILL.md` or the correct reference module with a stable `VD-...` ID, keep adapters as thin pointers, and do not duplicate rule text into platform files. Keep examples illustrative and free of invented facts.
 
-Hal yang tidak pernah dilakukan VerbaDOC:
+## License
 
-* Mengarang fakta, angka, sitasi, kutipan, atau pengalaman pribadi
-* Mengganti frasa formal akademik secara massal hanya agar terlihat berbeda
-* Sengaja membuat typo, kesalahan tata bahasa, atau struktur yang diberantakkan
-* Mengejar skor detektor dengan mengorbankan makna, fakta, atau suara penulis
+No `LICENSE` file is present in this repository yet, so no license is granted by this README. The `license` field in `package.json` is metadata only until a license file is added.
 
-## 📌 Prinsip Proyek
+## Acknowledgements
 
-> **Do not rewrite a text to make it sound human. Understand the writer's intention, preserve their voice, and make the writing clearer, more precise, and more natural without changing what they actually mean.**
+Built from established academic-writing criteria (including the Trismanto sentence-effectiveness criteria used in module 03) and the documented patterns of AI-generated text catalogued by the respective skill authors whose work informed the anti-slop and humanizing rules. See the modules themselves for the rules distilled from those sources.
