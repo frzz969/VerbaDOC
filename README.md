@@ -1,10 +1,21 @@
 # VerbaDOC
 
-[![GitHub stars](https://img.shields.io/github/stars/frzz969/VerbaDOC?style=flat-square)](https://github.com/frzz969/VerbaDOC/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/frzz969/VerbaDOC?style=flat-square)](https://github.com/frzz969/VerbaDOC/network/members)
-[![GitHub issues](https://img.shields.io/github/issues/frzz969/VerbaDOC?style=flat-square)](https://github.com/frzz969/VerbaDOC/issues)
-[![Last commit](https://img.shields.io/github/last-commit/frzz969/VerbaDOC?style=flat-square)](https://github.com/frzz969/VerbaDOC/commits)
-[![Repository size](https://img.shields.io/github/repo-size/frzz969/VerbaDOC?style=flat-square)](https://github.com/frzz969/VerbaDOC)
+![Agent Skill](https://img.shields.io/badge/Agent%20Skill-Markdown%20Instructions-2563EB?style=flat-square)
+![Document Humanizing](https://img.shields.io/badge/Humanizing-Document%20Editing-0F766E?style=flat-square)
+![Author Voice Preservation](https://img.shields.io/badge/Author%20Voice-Preservation-7C3AED?style=flat-square)
+![Anti-Fabrication](https://img.shields.io/badge/Anti--Fabrication-Factual%20Integrity-B45309?style=flat-square)
+![Adaptive Editing](https://img.shields.io/badge/Adaptive%20Editing-Levels%200--3-4F46E5?style=flat-square)
+![Logical Audit](https://img.shields.io/badge/Logical%20Audit-Reasoning%20%26%20Evidence-0891B2?style=flat-square)
+![Academic Writing](https://img.shields.io/badge/Academic%20Writing-Indonesian%20Documents-059669?style=flat-square)
+![Reference Modules](https://img.shields.io/badge/Reference%20Modules-8%20Modules-334155?style=flat-square)
+![Install](https://img.shields.io/badge/Install-npx%20from%20GitHub-111827?style=flat-square)
+
+![Claude Code](https://img.shields.io/badge/Claude%20Code-Supported-6F5BD6?style=flat-square)
+![Codex](https://img.shields.io/badge/Codex-Supported-111827?style=flat-square)
+![Gemini CLI](https://img.shields.io/badge/Gemini%20CLI-Supported-1D4ED8?style=flat-square)
+![OpenCode](https://img.shields.io/badge/OpenCode-Supported-0F766E?style=flat-square)
+![Cursor](https://img.shields.io/badge/Cursor-Supported-334155?style=flat-square)
+![Windsurf](https://img.shields.io/badge/Windsurf-Supported-0EA5E9?style=flat-square)
 
 A document-writing and humanizing skill for AI agents. VerbaDOC helps produce and revise academic and professional documents in Indonesian: reports, proposals, theses, papers, studies, and official documents. It does this without changing meaning, facts, citations, or the author's voice.
 
